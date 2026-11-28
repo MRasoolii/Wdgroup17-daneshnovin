@@ -1,0 +1,391 @@
+/* =========================================================
+   پالت رنگی دقیق و هماهنگ با سایت گروه دانش نوین
+========================================================= */
+:root {
+  --brand-dark: #063F3B;
+  --brand-dark-hover: #042E2B;
+  --brand-teal: #0F6E67;
+  --brand-mint-badge: #97D8C6;
+  --brand-mint-mid: #5BB5A2;
+
+  --bg-page: #F4FAF8;
+  --bg-mint-card: #E8F4F0;
+  --bg-white: #FFFFFF;
+  --bg-soft: #F6FAFA;
+  --bg-note: #EEF6F4;
+
+  --border-soft: #DCE9E5;
+  --border-mint: #CBE2DB;
+
+  --text-primary: #073B37;
+  --text-muted: #6E8583;
+
+  --gold-bg: #FEF6E4;
+  --gold-text: #946200;
+
+  --font-main: 'Vazirmatn', Tahoma, sans-serif;
+}
+
+/* ==================== تنظیمات پایه ==================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* ==================== هدر و فوتر ==================== */
+.site-header,
+.site-footer {
+  background-color: var(--brand-dark);
+}
+
+.brand-logo-box {
+  background-color: var(--brand-mint-badge);
+  color: var(--brand-dark);
+}
+
+.header-subtitle {
+  color: rgba(232, 244, 240, 0.78);
+}
+
+.header-link {
+  color: rgba(255, 255, 255, 0.85);
+  transition: color 0.2s ease;
+}
+
+.header-link:hover {
+  color: var(--brand-mint-badge);
+}
+
+.header-pill {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(151, 216, 198, 0.22);
+}
+
+.header-exit-btn {
+  background-color: rgba(151, 216, 198, 0.16);
+  color: var(--brand-mint-badge);
+  border: 1px solid rgba(151, 216, 198, 0.35);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.header-exit-btn:hover {
+  background-color: var(--brand-mint-badge);
+  color: var(--brand-dark);
+}
+
+.mobile-menu {
+  display: none;
+}
+
+.menu-checkbox:checked ~ .mobile-menu {
+  display: block;
+}
+
+/* ==================== کارت‌ها و کادرها ==================== */
+.white-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 12px 32px rgba(6, 63, 59, 0.055);
+}
+
+.mint-info-card {
+  background: linear-gradient(180deg, #EDF7F4 0%, #E3F1EC 100%);
+  border: 1px solid var(--border-mint);
+  box-shadow: 0 10px 26px rgba(6, 63, 59, 0.04);
+}
+
+.soft-box {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-soft);
+}
+
+.inner-white-note {
+  background-color: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--border-mint);
+}
+
+.inner-white-note summary {
+  list-style: none;
+}
+
+.inner-white-note summary::-webkit-details-marker {
+  display: none;
+}
+
+.top-pill-badge {
+  background-color: var(--bg-white);
+  color: var(--brand-dark);
+  border: 1px solid var(--border-mint);
+}
+
+.soft-icon-box {
+  background-color: var(--bg-mint-card);
+  color: var(--brand-dark);
+}
+
+.stat-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(6, 63, 59, 0.095);
+}
+
+/* ==================== نشانگر زنده و حلقه معدل ==================== */
+.live-status-pill {
+  background-color: var(--bg-mint-card);
+  color: var(--brand-dark);
+  border: 1px solid var(--border-mint);
+}
+
+.pulse-dot {
+  background-color: #16A34A;
+  box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55);
+  animation: pulse-ring 1.8s infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(22, 163, 74, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0);
+  }
+}
+
+.gpa-ring {
+  background: conic-gradient(var(--brand-dark) 0% 96.75%, #D3E8E2 96.75% 100%);
+  box-shadow: 0 8px 20px rgba(6, 63, 59, 0.12);
+}
+
+.gpa-ring-inner {
+  background-color: var(--bg-white);
+}
+
+/* ==================== نمودار پیشرفت ماهانه ==================== */
+.chart-box {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border-soft);
+}
+
+.bar-track {
+  background-color: var(--bg-mint-card);
+}
+
+.chart-bar {
+  background: linear-gradient(180deg, var(--brand-mint-mid) 0%, var(--brand-teal) 100%);
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.chart-bar-active {
+  background: linear-gradient(180deg, var(--brand-teal) 0%, var(--brand-dark) 100%);
+}
+
+.chart-bar:hover {
+  transform: scaleY(1.03);
+  filter: brightness(1.06);
+}
+
+/* ==================== تب‌های تعاملی ==================== */
+.tab-buttons {
+  background-color: var(--bg-mint-card);
+  border: 1px solid var(--border-mint);
+}
+
+.tab-btn {
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tab-panel {
+  display: none;
+}
+
+#tab-grades:checked ~ .panel-grades {
+  display: block;
+}
+
+#tab-schedule:checked ~ .panel-schedule {
+  display: block;
+}
+
+#tab-grades:checked ~ div .tab-btn-grades,
+#tab-schedule:checked ~ div .tab-btn-schedule {
+  background-color: var(--brand-dark);
+  color: #FFFFFF;
+}
+
+/* ==================== خط زمانی (Timeline) ==================== */
+.timeline-list {
+  border-right: 2px solid var(--border-mint);
+}
+
+.timeline-dot {
+  position: absolute;
+  right: -31px;
+  top: 18px;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: var(--bg-white);
+  border: 2.5px solid var(--brand-teal);
+}
+
+.timeline-dot-active {
+  background-color: var(--brand-dark);
+  border-color: var(--brand-mint-badge);
+  box-shadow: 0 0 0 4px rgba(151, 216, 198, 0.45);
+}
+
+/* ==================== جداول، برچسب‌ها و پیشرفت ==================== */
+.table-wrapper {
+  border: 1px solid var(--border-soft);
+  background-color: var(--bg-white);
+}
+
+.data-table thead tr {
+  background-color: var(--bg-mint-card);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-mint);
+}
+
+.data-table tbody tr {
+  border-bottom: 1px solid var(--border-soft);
+  transition: background-color 0.15s ease;
+}
+
+.data-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+  background-color: var(--bg-soft);
+}
+
+.mint-tag {
+  background-color: var(--bg-mint-card);
+  color: var(--brand-dark);
+}
+
+.warn-tag,
+.gold-star-badge {
+  background-color: var(--gold-bg);
+  color: var(--gold-text);
+}
+
+.trend-up {
+  color: var(--brand-teal);
+  font-weight: 700;
+}
+
+.progress-bg {
+  background-color: var(--bg-mint-card);
+}
+
+.progress-bar {
+  background-color: var(--brand-dark);
+}
+
+/* ==================== فرم، دکمه‌ها و پنجره رسید ==================== */
+.custom-input {
+  background-color: var(--bg-soft);
+  color: var(--text-primary);
+  border: 1px solid var(--border-soft);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.custom-input::placeholder {
+  color: #93A7A5;
+}
+
+.custom-input:focus {
+  background-color: var(--bg-white);
+  border-color: var(--brand-teal);
+  box-shadow: 0 0 0 3px rgba(15, 110, 103, 0.14);
+}
+
+.link-teal {
+  color: var(--brand-teal);
+  transition: color 0.2s ease;
+}
+
+.link-teal:hover {
+  color: var(--brand-dark);
+}
+
+.btn-brand {
+  background-color: var(--brand-dark);
+  color: #FFFFFF;
+  border: 1px solid var(--brand-dark);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-brand:hover {
+  background-color: var(--brand-dark-hover);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background-color: var(--bg-white);
+  color: var(--brand-dark);
+  border: 1px solid var(--border-mint);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-outline:hover {
+  background-color: var(--bg-mint-card);
+  border-color: var(--brand-teal);
+}
+
+.preview-note {
+  background-color: var(--bg-note);
+  color: var(--text-muted);
+}
+
+.modal-backdrop {
+  background-color: rgba(6, 63, 59, 0.45);
+  backdrop-filter: blur(4px);
+}
+
+/* ==================== استایل چاپ کارنامه ==================== */
+@media print {
+  header,
+  footer,
+  #progress,
+  #attendance,
+  #tuition,
+  #contact,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #FFFFFF;
+  }
+
+  .white-card {
+    box-shadow: none;
+    border: 1px solid #CCCCCC;
+  }
+}
