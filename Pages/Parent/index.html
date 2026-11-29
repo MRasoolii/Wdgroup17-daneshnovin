@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>دانش نوین | پنل اختصاصی اولیا</title>
+
+  <!-- فونت رسمی پروژه: Vazirmatn -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- آیکون‌های Font Awesome هماهنگ با صفحه اصلی سایت -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Tailwind CSS با پالت دقیق Teal Harmony تیم دانش نوین -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "ice-white": "#E0F7FA",
+            "light-cyan": "#B2EBF2",
+            "aqua": "#4DD0E1",
+            "turquoise": "#26C6DA",
+            "deep-teal": "#00838F",
+            "dark-teal": "#006064",
+          },
+          fontFamily: {
+            vazir: ["Vazirmatn", "Tahoma", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- فایل CSS اختصاصی پروژه -->
+  <link rel="stylesheet" href="./src/output.css" />
+</head>
+
+<body class="font-vazir bg-ice-white text-dark-teal overflow-x-hidden min-h-screen flex flex-col">
+
+  <!-- ==================== HEADER (دقیقاً هماهنگ با صفحه اصلی سایت) ==================== -->
+  <header class="bg-dark-teal text-white sticky top-0 z-50 border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <!-- لوگو و عنوان -->
+      <a href="#hero-panel" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-2xl bg-turquoise text-dark-teal flex items-center justify-center text-2xl transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div>
+          <h1 class="text-xl font-black leading-tight">دانش نوین</h1>
+          <p class="text-xs text-light-cyan">پنل اختصاصی اولیا</p>
+        </div>
+      </a>
+
+      <!-- لینک‌های دسکتاپ با انیمیشن زیرخط مشابه سایت اصلی -->
+      <div class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="#hero-panel"
+          class="relative pb-1 text-light-cyan hover:text-turquoise transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-0.5 after:w-0 after:bg-turquoise after:rounded-full after:transition-all after:duration-300 hover:after:w-full">
+          نمای کلی
+        </a>
+        <a href="#progress"
+          class="relative pb-1 text-light-cyan hover:text-turquoise transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-0.5 after:w-0 after:bg-turquoise after:rounded-full after:transition-all after:duration-300 hover:after:w-full">
+          تحلیل پیشرفت
+        </a>
+        <a href="#academic"
+          class="relative pb-1 text-light-cyan hover:text-turquoise transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-0.5 after:w-0 after:bg-turquoise after:rounded-full after:transition-all after:duration-300 hover:after:w-full">
+          کارنامه و برنامه
+        </a>
+        <a href="#attendance"
+          class="relative pb-1 text-light-cyan hover:text-turquoise transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-0.5 after:w-0 after:bg-turquoise after:rounded-full after:transition-all after:duration-300 hover:after:w-full">
+          حضور و تکالیف
+        </a>
+        <a href="#tuition"
+          class="relative pb-1 text-light-cyan hover:text-turquoise transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-0.5 after:w-0 after:bg-turquoise after:rounded-full after:transition-all after:duration-300 hover:after:w-full">
+          شهریه
+        </a>
+        <a href="#contact"
+          class="relative pb-1 text-light-cyan hover:text-turquoise transition-colors duration-300 after:absolute after:bottom-0 after:right-0 after:h-0.5 after:w-0 after:bg-turquoise after:rounded-full after:transition-all after:duration-300 hover:after:w-full">
+          ارتباط با مدرسه
+        </a>
+      </div>
+
+      <!-- دکمه سمت چپ هدر با افکت درخشش -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="#contact"
+          class="group relative overflow-hidden bg-turquoise text-dark-teal px-5 py-2.5 rounded-xl font-bold text-sm transition-all duration-300 hover:bg-light-cyan hover:shadow-lg hover:shadow-turquoise/30">
+          <span class="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/50 to-transparent transition-transform duration-700 group-hover:translate-x-full"></span>
+          <span class="relative inline-flex items-center gap-2">
+            ارسال پیام به مشاور
+            <i class="fa-solid fa-paper-plane text-xs"></i>
+          </span>
+        </a>
+      </div>
+
+      <!-- دکمه منوی موبایل -->
+      <label for="mobile-nav-toggle" class="lg:hidden cursor-pointer w-10 h-10 rounded-xl bg-white/10 text-light-cyan flex items-center justify-center hover:bg-turquoise hover:text-dark-teal transition-colors" aria-label="باز کردن منو">
+        <i class="fa-solid fa-bars text-lg"></i>
+      </label>
+    </nav>
+
+    <!-- منوی بازشونده موبایل -->
+    <input type="checkbox" id="mobile-nav-toggle" class="menu-checkbox hidden" />
+    <div class="mobile-menu lg:hidden px-6 pb-5">
+      <div class="flex flex-col gap-3 pt-4 border-t border-white/10 text-sm text-light-cyan">
+        <a href="#hero-panel" class="py-1.5 hover:text-turquoise transition-colors">نمای کلی</a>
+        <a href="#progress" class="py-1.5 hover:text-turquoise transition-colors">تحلیل پیشرفت</a>
+        <a href="#academic" class="py-1.5 hover:text-turquoise transition-colors">کارنامه و برنامه هفتگی</a>
+        <a href="#attendance" class="py-1.5 hover:text-turquoise transition-colors">حضور و غیاب و تکالیف</a>
+        <a href="#tuition" class="py-1.5 hover:text-turquoise transition-colors">وضعیت شهریه</a>
+        <a href="#contact" class="py-1.5 hover:text-turquoise transition-colors">ارتباط با مدرسه</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO BANNER پنل اولیا (با همان تم Dark Teal و هاله‌های نوری) ==================== -->
+  <section id="hero-panel" class="bg-dark-teal text-white relative overflow-hidden scroll-mt-24">
+    <div class="absolute w-96 h-96 bg-deep-teal/35 rounded-full blur-3xl -top-28 -left-20 pointer-events-none"></div>
+    <div class="absolute w-72 h-72 bg-turquoise/15 rounded-full blur-3xl bottom-0 right-0 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 py-12 lg:py-16 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+        <!-- مشخصات دانش‌آموز و وضعیت زنده -->
+        <div class="lg:col-span-8 space-y-6">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="inline-flex items-center gap-2 text-xs font-bold bg-white/10 border border-white/15 text-light-cyan px-4 py-1.5 rounded-full">
+              <i class="fa-solid fa-people-roof text-turquoise"></i>
+              فضای اختصاصی همراهی اولیا
+            </span>
+            <span class="inline-flex items-center gap-2 text-xs font-bold bg-turquoise/15 border border-turquoise/40 text-light-cyan px-4 py-1.5 rounded-full">
+              <span class="pulse-dot w-2.5 h-2.5 rounded-full"></span>
+              امروز حاضر در مدرسه
+            </span>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <img src="./assets/parent-avatar.svg" alt="نمایه دانش‌آموز" class="w-16 h-16 rounded-2xl border-2 border-turquoise/60 shrink-0 shadow-lg" />
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-black leading-snug">
+                خوش آمدید، ولی محترم
+                <span class="text-turquoise">امیرحسین رضایی</span>
+              </h2>
+              <p class="text-light-cyan/90 text-sm mt-1.5">
+                پایه دهم ریاضی — کلاس ۱۰۲ &nbsp;|&nbsp; کد دانش‌آموزی: <strong class="text-white">۴۰۵۱۰۲</strong> &nbsp;|&nbsp; مشاور: استاد کریمی
+              </p>
+            </div>
+          </div>
+
+          <!-- ۳ باکس شیشه‌ای وضعیت لحظه‌ای امروز -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 flex items-center gap-3.5 hover:border-turquoise/50 transition-colors">
+              <div class="w-11 h-11 rounded-xl bg-turquoise/20 text-turquoise flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <span class="block text-xs text-light-cyan">ثبت ورود امروز</span>
+                <strong class="text-sm font-bold text-white">ساعت ۰۷:۳۸</strong>
+              </div>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 flex items-center gap-3.5 hover:border-turquoise/50 transition-colors">
+              <div class="w-11 h-11 rounded-xl bg-turquoise/20 text-turquoise flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-flask"></i>
+              </div>
+              <div>
+                <span class="block text-xs text-light-cyan">کلاس فعلی</span>
+                <strong class="text-sm font-bold text-white">فیزیک — آزمایشگاه ۱</strong>
+              </div>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 flex items-center gap-3.5 hover:border-turquoise/50 transition-colors">
+              <div class="w-11 h-11 rounded-xl bg-turquoise/20 text-turquoise flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div>
+                <span class="block text-xs text-light-cyan">رتبه در کلاس</span>
+                <strong class="text-sm font-bold text-white">سوم (از ۲۸ نفر)</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- دکمه‌های دسترسی سریع -->
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="#academic"
+              class="group relative overflow-hidden bg-turquoise text-dark-teal px-6 py-3 rounded-xl font-bold text-sm transition-all duration-300 hover:bg-light-cyan hover:shadow-xl hover:shadow-turquoise/30 hover:-translate-y-0.5">
+              <span class="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/50 to-transparent transition-transform duration-700 group-hover:translate-x-full"></span>
+              <span class="relative inline-flex items-center gap-2">
+                مشاهده کارنامه و برنامه
+                <i class="fa-solid fa-arrow-left"></i>
+              </span>
+            </a>
+
+            <a href="#tuition"
+              class="border border-white/30 text-white px-6 py-3 rounded-xl text-sm font-bold hover:bg-white/10 hover:border-turquoise/60 hover:-translate-y-0.5 transition-all duration-300">
+              وضعیت شهریه و رسیدها
+            </a>
+          </div>
+        </div>
+
+        <!-- کارت شیشه‌ای حلقه معدل کل -->
+        <div class="lg:col-span-4">
+          <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-[2rem] p-7 text-center shadow-2xl">
+            <span class="inline-block text-xs font-bold bg-turquoise/20 text-light-cyan px-4 py-1.5 rounded-full mb-5">
+              شاخص کل نیم‌سال اول
+            </span>
+
+            <div class="gpa-ring w-36 h-36 rounded-full flex items-center justify-center mx-auto mb-5">
+              <div class="gpa-ring-inner w-28 h-28 rounded-full flex flex-col items-center justify-center">
+                <span class="text-3xl font-black text-white leading-none">۱۹.۳۵</span>
+                <span class="text-xs text-light-cyan mt-1">از ۲۰ نمره</span>
+              </div>
+            </div>
+
+            <h3 class="text-base font-black text-white">عملکرد تحصیلی بسیار عالی</h3>
+            <p class="text-xs text-light-cyan leading-6 mt-2">
+              معدل دانش‌آموز نسبت به ماه گذشته <strong class="text-turquoise">۰.۴۰ نمره رشد</strong> داشته و در محدوده برتر پایه قرار دارد.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== بدنه اصلی پنل اولیا ==================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-12 space-y-10">
+
+    <!-- بخش ۱: ۴ کارت کلیدی آمار (هماهنگ با Role Cards سایت اصلی) -->
+    <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 no-print">
+
+      <article class="group bg-white rounded-[2rem] p-6 border border-gray-100 transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-dark-teal/10 hover:border-turquoise/50 flex items-center justify-between">
+        <div>
+          <p class="text-xs font-semibold text-gray-500">درصد حضور در کلاس</p>
+          <p class="text-3xl font-black text-dark-teal mt-2">۹۷٪</p>
+          <span class="inline-block mt-3 text-[11px] font-bold text-deep-teal bg-light-cyan/50 px-3 py-1 rounded-full">
+            فقط ۱ غیبت موجه
+          </span>
+        </div>
+        <div class="w-14 h-14 rounded-2xl bg-dark-teal text-turquoise flex items-center justify-center text-2xl transition-all duration-500 group-hover:bg-deep-teal group-hover:rotate-6 group-hover:scale-110">
+          <i class="fa-solid fa-calendar-check"></i>
+        </div>
+      </article>
+
+      <article class="group bg-white rounded-[2rem] p-6 border border-gray-100 transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-dark-teal/10 hover:border-turquoise/50 flex items-center justify-between">
+        <div>
+          <p class="text-xs font-semibold text-gray-500">نمره انضباط</p>
+          <p class="text-3xl font-black text-dark-teal mt-2">۲۰</p>
+          <span class="inline-block mt-3 text-[11px] font-bold text-[#00796B] bg-[#E0F2F1] px-3 py-1 rounded-full">
+            بدون مورد انضباطی
+          </span>
+        </div>
+        <div class="w-14 h-14 rounded-2xl bg-light-cyan text-dark-teal flex items-center justify-center text-2xl transition-all duration-500 group-hover:bg-turquoise group-hover:rotate-6 group-hover:scale-110">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+      </article>
+
+      <article class="group bg-white rounded-[2rem] p-6 border border-gray-100 transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-dark-teal/10 hover:border-turquoise/50 flex items-center justify-between">
+        <div>
+          <p class="text-xs font-semibold text-gray-500">تکالیف باقی‌مانده</p>
+          <p class="text-3xl font-black text-dark-teal mt-2">۲ مورد</p>
+          <span class="inline-block mt-3 text-[11px] font-bold text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
+            نزدیک‌ترین: چهارشنبه
+          </span>
+        </div>
+        <div class="w-14 h-14 rounded-2xl bg-dark-teal text-turquoise flex items-center justify-center text-2xl transition-all duration-500 group-hover:bg-deep-teal group-hover:rotate-6 group-hover:scale-110">
+          <i class="fa-solid fa-list-check"></i>
+        </div>
+      </article>
+
+      <article class="group bg-white rounded-[2rem] p-6 border border-gray-100 transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-dark-teal/10 hover:border-turquoise/50 flex items-center justify-between">
+        <div>
+          <p class="text-xs font-semibold text-gray-500">وضعیت شهریه</p>
+          <p class="text-2xl font-black text-dark-teal mt-2">۶۹٪ تسویه</p>
+          <span class="inline-block mt-3 text-[11px] font-bold text-deep-teal bg-light-cyan/50 px-3 py-1 rounded-full">
+            قسط بعدی: ۱۵ دی
+          </span>
+        </div>
+        <div class="w-14 h-14 rounded-2xl bg-light-cyan text-dark-teal flex items-center justify-center text-2xl transition-all duration-500 group-hover:bg-turquoise group-hover:rotate-6 group-hover:scale-110">
+          <i class="fa-solid fa-credit-card"></i>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- بخش ۲: نمودار میله‌ای پیشرفت ماهانه + یادداشت مشاور پایه -->
+    <section id="progress" class="grid grid-cols-1 lg:grid-cols-12 gap-6 scroll-mt-24">
+
+      <!-- نمودار پیشرفت معدل -->
+      <div class="lg:col-span-7 bg-white rounded-[2rem] p-7 border border-gray-100 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-6">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-light-cyan/70 text-dark-teal flex items-center justify-center text-lg">
+              <i class="fa-solid fa-chart-column"></i>
+            </div>
+            <div>
+              <h2 class="text-lg font-black text-dark-teal">روند پیشرفت ماهانه معدل</h2>
+              <p class="text-xs text-gray-500 mt-0.5">مقایسه میانگین نمرات ماهانه در نیم‌سال اول</p>
+            </div>
+          </div>
+          <span class="self-start sm:self-auto text-xs font-bold text-deep-teal bg-light-cyan/50 px-3.5 py-1.5 rounded-full">
+            روند صعودی پایدار
+          </span>
+        </div>
+
+        <div class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-5 grid grid-cols-4 gap-4 items-end">
+          <div class="flex flex-col items-center gap-2">
+            <span class="text-xs font-bold text-dark-teal">۱۸.۵۰</span>
+            <div class="bar-track w-10 sm:w-12 h-36 rounded-xl flex items-end p-1">
+              <div class="chart-bar w-full rounded-lg" style="height: 74%;"></div>
+            </div>
+            <span class="text-xs font-medium text-gray-500">مهر</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-2">
+            <span class="text-xs font-bold text-dark-teal">۱۸.۹۵</span>
+            <div class="bar-track w-10 sm:w-12 h-36 rounded-xl flex items-end p-1">
+              <div class="chart-bar w-full rounded-lg" style="height: 82%;"></div>
+            </div>
+            <span class="text-xs font-medium text-gray-500">آبان</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-2">
+            <span class="text-xs font-bold text-dark-teal">۱۹.۱۰</span>
+            <div class="bar-track w-10 sm:w-12 h-36 rounded-xl flex items-end p-1">
+              <div class="chart-bar w-full rounded-lg" style="height: 88%;"></div>
+            </div>
+            <span class="text-xs font-medium text-gray-500">آذر</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-2">
+            <span class="text-xs font-black text-deep-teal">۱۹.۳۵</span>
+            <div class="bar-track w-10 sm:w-12 h-36 rounded-xl flex items-end p-1">
+              <div class="chart-bar chart-bar-active w-full rounded-lg" style="height: 96%;"></div>
+            </div>
+            <span class="text-xs font-bold text-dark-teal">اکنون</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- یادداشت مشاور و نشان‌های تشویقی (تم گرادیانت مشابه CTA سایت اصلی) -->
+      <div class="lg:col-span-5 bg-gradient-to-bl from-deep-teal to-dark-teal text-white rounded-[2rem] p-7 relative overflow-hidden flex flex-col justify-between gap-6 shadow-lg">
+        <div class="absolute w-48 h-48 bg-turquoise/15 rounded-full blur-2xl -top-12 -left-12 pointer-events-none"></div>
+
+        <div class="relative">
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-10 h-10 rounded-xl bg-turquoise text-dark-teal flex items-center justify-center">
+                <i class="fa-solid fa-comment-dots"></i>
+              </div>
+              <h2 class="text-lg font-black">یادداشت مشاور پایه</h2>
+            </div>
+            <span class="text-xs font-bold bg-turquoise/20 border border-turquoise/40 text-light-cyan px-3 py-1 rounded-full">
+              <i class="fa-solid fa-star text-turquoise ml-1"></i>
+              دانش‌آموز منظم
+            </span>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4 text-xs sm:text-sm text-light-cyan leading-7">
+            «امیرحسین در ماه اخیر پیشرفت چشمگیری در حل تمرین‌های حسابان و مشارکت کلاسی فیزیک داشته است. پیشنهاد می‌شود برای امتحانات نوبت اول، مرور تست‌های فصل ۲ شیمی در برنامه آخر هفته قرار گیرد.»
+            <span class="block text-xs text-turquoise mt-3 font-bold">— استاد کریمی | ثبت شده در ۱۵ آذر</span>
+          </div>
+        </div>
+
+        <div class="relative">
+          <p class="text-xs font-bold text-light-cyan mb-3">نشان‌های تشویقی ثبت‌شده این ماه:</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-white/15 border border-white/15 text-white px-3 py-1.5 rounded-xl text-xs font-semibold">
+              <i class="fa-solid fa-award text-turquoise ml-1"></i> حضور بی‌نقص
+            </span>
+            <span class="bg-white/15 border border-white/15 text-white px-3 py-1.5 rounded-xl text-xs font-semibold">
+              <i class="fa-solid fa-award text-turquoise ml-1"></i> نمره کامل زبان
+            </span>
+            <span class="bg-white/15 border border-white/15 text-white px-3 py-1.5 rounded-xl text-xs font-semibold">
+              <i class="fa-solid fa-award text-turquoise ml-1"></i> تحویل به‌موقع پروژه
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- بخش ۳: امور آموزشی (تب‌های کارنامه و برنامه هفتگی + جستجو و چاپ) -->
+    <section id="academic" class="bg-white rounded-[2rem] p-7 border border-gray-100 shadow-sm scroll-mt-24">
+      <div class="tabs-container">
+        <input type="radio" name="academic-tab" id="tab-grades" class="hidden" checked />
+        <input type="radio" name="academic-tab" id="tab-schedule" class="hidden" />
+
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-2xl bg-dark-teal text-turquoise flex items-center justify-center text-xl">
+              <i class="fa-solid fa-book-open-reader"></i>
+            </div>
+            <div>
+              <h2 class="text-xl font-black text-dark-teal">امور آموزشی دانش‌آموز</h2>
+              <p class="text-xs sm:text-sm text-gray-500 mt-0.5">بین کارنامه نمرات و برنامه هفتگی کلاس جابه‌جا شوید</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 no-print">
+            <div class="inline-flex bg-ice-white border border-light-cyan p-1 rounded-2xl">
+              <label for="tab-grades" class="tab-btn-grades px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-bold text-dark-teal cursor-pointer transition-all">
+                <i class="fa-solid fa-file-lines ml-1.5"></i>کارنامه و نمرات
+              </label>
+              <label for="tab-schedule" class="tab-btn-schedule px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-bold text-dark-teal cursor-pointer transition-all">
+                <i class="fa-solid fa-calendar-week ml-1.5"></i>برنامه هفتگی
+              </label>
+            </div>
+
+            <button type="button" id="print-grades-btn"
+              class="inline-flex items-center gap-2 bg-light-cyan/60 text-dark-teal hover:bg-turquoise px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-colors cursor-pointer">
+              <i class="fa-solid fa-print"></i>
+              چاپ کارنامه
+            </button>
+          </div>
+        </div>
+
+        <!-- تب ۱: کارنامه و نمرات -->
+        <div class="tab-panel panel-grades">
+          <div class="mb-4 max-w-xs relative no-print">
+            <i class="fa-solid fa-magnifying-glass text-deep-teal text-xs absolute right-3.5 top-1/2 -translate-y-1/2"></i>
+            <input
+              type="text"
+              id="grade-search"
+              placeholder="جستجوی نام درس یا دبیر..."
+              class="w-full bg-ice-white/60 border border-light-cyan rounded-xl pr-9 pl-4 py-2.5 text-xs sm:text-sm text-dark-teal placeholder:text-gray-400 focus:outline-none focus:bg-white focus:border-turquoise focus:ring-2 focus:ring-turquoise/30 transition-all"
+            />
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-light-cyan/70">
+            <table class="w-full text-right border-collapse">
+              <thead>
+                <tr class="bg-light-cyan/50 text-dark-teal border-b border-light-cyan">
+                  <th class="p-4 text-xs sm:text-sm font-bold">نام درس</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">دبیر مربوطه</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">مستمر</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">آزمون ماهانه</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">تسلط درسی</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">وضعیت</th>
+                </tr>
+              </thead>
+              <tbody id="grades-tbody" class="text-xs sm:text-sm divide-y divide-light-cyan/40">
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">حسابان و ریاضیات</td>
+                  <td class="p-4 text-gray-500">استاد محمدی</td>
+                  <td class="p-4">۱۹.۵</td>
+                  <td class="p-4 font-bold text-dark-teal">۱۹ <span class="text-deep-teal text-[11px]">(+۰.۵)</span></td>
+                  <td class="p-4">
+                    <div class="w-24 h-2 bg-light-cyan/70 rounded-full overflow-hidden">
+                      <div class="h-full bg-deep-teal rounded-full" style="width: 95%;"></div>
+                    </div>
+                  </td>
+                  <td class="p-4"><span class="bg-[#E0F2F1] text-[#00695C] px-3 py-1 rounded-full text-xs font-bold">بسیار عالی</span></td>
+                </tr>
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">فیزیک</td>
+                  <td class="p-4 text-gray-500">استاد نادری</td>
+                  <td class="p-4">۱۹</td>
+                  <td class="p-4 font-bold text-dark-teal">۱۸.۵ <span class="text-deep-teal text-[11px]">(+۰.۲۵)</span></td>
+                  <td class="p-4">
+                    <div class="w-24 h-2 bg-light-cyan/70 rounded-full overflow-hidden">
+                      <div class="h-full bg-deep-teal rounded-full" style="width: 92%;"></div>
+                    </div>
+                  </td>
+                  <td class="p-4"><span class="bg-light-cyan/60 text-dark-teal px-3 py-1 rounded-full text-xs font-bold">عالی</span></td>
+                </tr>
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">زبان انگلیسی</td>
+                  <td class="p-4 text-gray-500">استاد شریفی</td>
+                  <td class="p-4">۲۰</td>
+                  <td class="p-4 font-bold text-dark-teal">۲۰ <span class="text-deep-teal text-[11px]">(ثابت)</span></td>
+                  <td class="p-4">
+                    <div class="w-24 h-2 bg-light-cyan/70 rounded-full overflow-hidden">
+                      <div class="h-full bg-turquoise rounded-full" style="width: 100%;"></div>
+                    </div>
+                  </td>
+                  <td class="p-4"><span class="bg-turquoise/25 text-dark-teal px-3 py-1 rounded-full text-xs font-bold">برتر</span></td>
+                </tr>
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">شیمی</td>
+                  <td class="p-4 text-gray-500">استاد احمدی</td>
+                  <td class="p-4">۱۸.۵</td>
+                  <td class="p-4 font-bold text-dark-teal">۱۹ <span class="text-deep-teal text-[11px]">(+۰.۵)</span></td>
+                  <td class="p-4">
+                    <div class="w-24 h-2 bg-light-cyan/70 rounded-full overflow-hidden">
+                      <div class="h-full bg-deep-teal rounded-full" style="width: 94%;"></div>
+                    </div>
+                  </td>
+                  <td class="p-4"><span class="bg-light-cyan/60 text-dark-teal px-3 py-1 rounded-full text-xs font-bold">عالی</span></td>
+                </tr>
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">ادبیات فارسی</td>
+                  <td class="p-4 text-gray-500">استاد حسینی</td>
+                  <td class="p-4">۱۹.۵</td>
+                  <td class="p-4 font-bold text-dark-teal">۱۹.۷۵ <span class="text-deep-teal text-[11px]">(+۰.۲۵)</span></td>
+                  <td class="p-4">
+                    <div class="w-24 h-2 bg-light-cyan/70 rounded-full overflow-hidden">
+                      <div class="h-full bg-deep-teal rounded-full" style="width: 98%;"></div>
+                    </div>
+                  </td>
+                  <td class="p-4"><span class="bg-[#E0F2F1] text-[#00695C] px-3 py-1 rounded-full text-xs font-bold">بسیار عالی</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- تب ۲: برنامه هفتگی کلاس -->
+        <div class="tab-panel panel-schedule">
+          <div class="overflow-x-auto rounded-2xl border border-light-cyan/70">
+            <table class="w-full text-right border-collapse">
+              <thead>
+                <tr class="bg-light-cyan/50 text-dark-teal border-b border-light-cyan">
+                  <th class="p-4 text-xs sm:text-sm font-bold">روز هفته</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">زنگ اول (۰۸:۰۰)</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">زنگ دوم (۰۹:۴۵)</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">زنگ سوم (۱۱:۳۰)</th>
+                  <th class="p-4 text-xs sm:text-sm font-bold">زنگ چهارم (۱۳:۱۵)</th>
+                </tr>
+              </thead>
+              <tbody class="text-xs sm:text-sm divide-y divide-light-cyan/40">
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">شنبه</td>
+                  <td class="p-4">حسابان</td>
+                  <td class="p-4">فیزیک (آزمایشگاه)</td>
+                  <td class="p-4">ادبیات فارسی</td>
+                  <td class="p-4">تربیت بدنی</td>
+                </tr>
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">یکشنبه</td>
+                  <td class="p-4">شیمی</td>
+                  <td class="p-4">زبان انگلیسی</td>
+                  <td class="p-4">هندسه</td>
+                  <td class="p-4">کارگاه کامپیوتر</td>
+                </tr>
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">دوشنبه</td>
+                  <td class="p-4">حسابان</td>
+                  <td class="p-4">دین و زندگی</td>
+                  <td class="p-4">فیزیک</td>
+                  <td class="p-4">آمار و احتمال</td>
+                </tr>
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">سه‌شنبه</td>
+                  <td class="p-4">زبان انگلیسی</td>
+                  <td class="p-4">شیمی (آزمایشگاه)</td>
+                  <td class="p-4">عربی</td>
+                  <td class="p-4">مشاوره و برنامه‌ریزی</td>
+                </tr>
+                <tr class="hover:bg-ice-white/50 transition-colors">
+                  <td class="p-4 font-bold text-dark-teal">چهارشنبه</td>
+                  <td class="p-4">هندسه</td>
+                  <td class="p-4">ادبیات فارسی</td>
+                  <td class="p-4">حسابان (حل تمرین)</td>
+                  <td class="p-4">آمادگی دفاعی</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۴: حضور و غیاب + خط زمانی امتحانات و تکالیف -->
+    <section id="attendance" class="grid grid-cols-1 lg:grid-cols-2 gap-6 scroll-mt-24">
+
+      <!-- گزارش حضور و غیاب -->
+      <div class="bg-white rounded-[2rem] p-7 border border-gray-100 shadow-sm">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-light-cyan/70 text-dark-teal flex items-center justify-center text-lg">
+              <i class="fa-solid fa-user-check"></i>
+            </div>
+            <div>
+              <h2 class="text-lg font-black text-dark-teal">گزارش حضور و غیاب</h2>
+              <p class="text-xs text-gray-500 mt-0.5">ثبت تردد روزانه با سامانه هوشمند مدرسه</p>
+            </div>
+          </div>
+          <span class="text-xs font-bold text-deep-teal bg-light-cyan/50 px-3 py-1.5 rounded-full">آذر ۱۴۰۵</span>
+        </div>
+
+        <ul class="space-y-3">
+          <li class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-4 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-sm text-dark-teal">شنبه — ۱۰ آذر</p>
+              <p class="text-xs text-gray-500 mt-0.5">ورود: ۰۷:۴۰ | خروج: ۱۴:۳۰</p>
+            </div>
+            <span class="bg-[#E0F2F1] text-[#00695C] px-3 py-1 rounded-full text-xs font-bold">حاضر</span>
+          </li>
+          <li class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-4 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-sm text-dark-teal">یکشنبه — ۱۱ آذر</p>
+              <p class="text-xs text-gray-500 mt-0.5">ورود: ۰۷:۳۵ | حضور کامل در تمام زنگ‌ها</p>
+            </div>
+            <span class="bg-[#E0F2F1] text-[#00695C] px-3 py-1 rounded-full text-xs font-bold">حاضر</span>
+          </li>
+          <li class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-4 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-sm text-dark-teal">دوشنبه — ۱۲ آذر</p>
+              <p class="text-xs text-gray-500 mt-0.5">ورود: ۰۸:۱۰ (تأخیر ۱۰ دقیقه‌ای زنگ اول)</p>
+            </div>
+            <span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-xs font-bold">تأخیر جزئی</span>
+          </li>
+          <li class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-4 flex items-center justify-between">
+            <div>
+              <p class="font-bold text-sm text-dark-teal">سه‌شنبه — ۱۳ آذر</p>
+              <p class="text-xs text-gray-500 mt-0.5">گواهی پزشکی ثبت شده توسط اولیا</p>
+            </div>
+            <span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-xs font-bold">غیبت موجه</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- خط زمانی امتحانات و تکالیف -->
+      <div class="bg-white rounded-[2rem] p-7 border border-gray-100 shadow-sm">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-light-cyan/70 text-dark-teal flex items-center justify-center text-lg">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+            <div>
+              <h2 class="text-lg font-black text-dark-teal">خط زمانی امتحانات و تکالیف</h2>
+              <p class="text-xs text-gray-500 mt-0.5">رویدادهای آموزشی هفته جاری و آینده</p>
+            </div>
+          </div>
+          <span class="text-xs font-bold text-deep-teal bg-light-cyan/50 px-3 py-1.5 rounded-full">۴ رویداد</span>
+        </div>
+
+        <ol class="timeline-list relative pr-6 space-y-4">
+          <li class="relative">
+            <span class="timeline-dot timeline-dot-active"></span>
+            <div class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-4 flex items-start justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold text-deep-teal">دوشنبه ۱۹ آذر — زنگ دوم</span>
+                <p class="font-bold text-sm text-dark-teal mt-0.5">آزمون فصل ۳ حسابان (تابع و معادله)</p>
+              </div>
+              <span class="bg-light-cyan/70 text-dark-teal px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0">امتحان</span>
+            </div>
+          </li>
+
+          <li class="relative">
+            <span class="timeline-dot"></span>
+            <div class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-4 flex items-start justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold text-gray-500">مهلت: چهارشنبه ۲۱ آذر</span>
+                <p class="font-bold text-sm text-dark-teal mt-0.5">تحویل گزارش کار آزمایشگاه فیزیک</p>
+              </div>
+              <span class="bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0">تکلیف</span>
+            </div>
+          </li>
+
+          <li class="relative">
+            <span class="timeline-dot"></span>
+            <div class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-4 flex items-start justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold text-gray-500">مهلت: شنبه ۲۴ آذر</span>
+                <p class="font-bold text-sm text-dark-teal mt-0.5">تمرین‌های دوره‌ای فصل ۲ شیمی</p>
+              </div>
+              <span class="bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0">تکلیف</span>
+            </div>
+          </li>
+
+          <li class="relative">
+            <span class="timeline-dot"></span>
+            <div class="bg-ice-white/60 border border-light-cyan/60 rounded-2xl p-4 flex items-start justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-bold text-gray-500">سه‌شنبه ۲۷ آذر — زنگ سوم</span>
+                <p class="font-bold text-sm text-dark-teal mt-0.5">ارزیابی شفاهی درس ۴ زبان انگلیسی</p>
+              </div>
+              <span class="bg-light-cyan/70 text-dark-teal px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0">شفاهی</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+    </section>
+
+    <!-- بخش ۵: امور مالی و وضعیت شهریه -->
+    <section id="tuition" class="bg-white rounded-[2rem] p-7 border border-gray-100 shadow-sm scroll-mt-24">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-5">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-dark-teal text-turquoise flex items-center justify-center text-xl">
+            <i class="fa-solid fa-wallet"></i>
+          </div>
+          <div>
+            <h2 class="text-xl font-black text-dark-teal">وضعیت شهریه و اقساط</h2>
+            <p class="text-xs sm:text-sm text-gray-500 mt-0.5">۱۱,۰۰۰,۰۰۰ تومان از کل ۱۶,۰۰۰,۰۰۰ تومان تسویه شده است</p>
+          </div>
+        </div>
+        <a href="#contact" class="self-start md:self-auto bg-light-cyan/60 text-dark-teal hover:bg-turquoise px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-colors">
+          پیگیری امور مالی
+        </a>
+      </div>
+
+      <!-- نوار پیشرفت کل پرداخت -->
+      <div class="bg-ice-white/70 border border-light-cyan rounded-2xl p-4 mb-5">
+        <div class="flex items-center justify-between text-xs font-bold mb-2">
+          <span class="text-dark-teal">میزان تسویه سال تحصیلی ۱۴۰۵-۱۴۰۶</span>
+          <span class="text-deep-teal">۶۹٪ پرداخت‌شده</span>
+        </div>
+        <div class="w-full h-3 bg-light-cyan rounded-full overflow-hidden">
+          <div class="h-full bg-gradient-to-l from-turquoise to-deep-teal rounded-full" style="width: 69%;"></div>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-light-cyan/70">
+        <table class="w-full text-right border-collapse">
+          <thead>
+            <tr class="bg-light-cyan/50 text-dark-teal border-b border-light-cyan">
+              <th class="p-4 text-xs sm:text-sm font-bold">شرح قسط</th>
+              <th class="p-4 text-xs sm:text-sm font-bold">تاریخ سررسید</th>
+              <th class="p-4 text-xs sm:text-sm font-bold">مبلغ (تومان)</th>
+              <th class="p-4 text-xs sm:text-sm font-bold">وضعیت</th>
+              <th class="p-4 text-xs sm:text-sm font-bold">رسید</th>
+            </tr>
+          </thead>
+          <tbody class="text-xs sm:text-sm divide-y divide-light-cyan/40">
+            <tr class="hover:bg-ice-white/50 transition-colors">
+              <td class="p-4 font-bold text-dark-teal">قسط اول (ثبت‌نام)</td>
+              <td class="p-4 text-gray-500">۱۵ شهریور ۱۴۰۵</td>
+              <td class="p-4 font-bold">۶,۰۰۰,۰۰۰</td>
+              <td class="p-4"><span class="bg-[#E0F2F1] text-[#00695C] px-3 py-1 rounded-full text-xs font-bold">پرداخت شده</span></td>
+              <td class="p-4">
+                <button
+                  type="button"
+                  class="view-receipt-btn text-deep-teal hover:text-dark-teal font-bold text-xs cursor-pointer inline-flex items-center gap-1"
+                  data-title="قسط اول (ثبت‌نام)"
+                  data-date="۱۴ شهریور ۱۴۰۵"
+                  data-amount="۶,۰۰۰,۰۰۰ تومان"
+                  data-code="DN-405102-8841"
+                >
+                  <i class="fa-solid fa-receipt"></i>
+                  مشاهده رسید
+                </button>
+              </td>
+            </tr>
+            <tr class="hover:bg-ice-white/50 transition-colors">
+              <td class="p-4 font-bold text-dark-teal">قسط دوم (پاییز)</td>
+              <td class="p-4 text-gray-500">۱۵ آبان ۱۴۰۵</td>
+              <td class="p-4 font-bold">۵,۰۰۰,۰۰۰</td>
+              <td class="p-4"><span class="bg-[#E0F2F1] text-[#00695C] px-3 py-1 rounded-full text-xs font-bold">پرداخت شده</span></td>
+              <td class="p-4">
+                <button
+                  type="button"
+                  class="view-receipt-btn text-deep-teal hover:text-dark-teal font-bold text-xs cursor-pointer inline-flex items-center gap-1"
+                  data-title="قسط دوم (پاییز)"
+                  data-date="۱۲ آبان ۱۴۰۵"
+                  data-amount="۵,۰۰۰,۰۰۰ تومان"
+                  data-code="DN-405102-9217"
+                >
+                  <i class="fa-solid fa-receipt"></i>
+                  مشاهده رسید
+                </button>
+              </td>
+            </tr>
+            <tr class="hover:bg-ice-white/50 transition-colors">
+              <td class="p-4 font-bold text-dark-teal">قسط سوم (زمستان)</td>
+              <td class="p-4 text-gray-500">۱۵ دی ۱۴۰۵</td>
+              <td class="p-4 font-bold">۵,۰۰۰,۰۰۰</td>
+              <td class="p-4"><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-xs font-bold">در انتظار پرداخت</span></td>
+              <td class="p-4 text-gray-400 text-xs">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- بخش ۶: اطلاعیه‌های مدرسه + فرم ارتباط با مشاور و دبیران -->
+    <section id="contact" class="grid grid-cols-1 lg:grid-cols-2 gap-6 scroll-mt-24">
+
+      <!-- اطلاعیه‌ها -->
+      <div class="bg-white rounded-[2rem] p-7 border border-gray-100 shadow-sm">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-dark-teal text-turquoise flex items-center justify-center text-lg">
+              <i class="fa-solid fa-bullhorn"></i>
+            </div>
+            <h2 class="text-lg font-black text-dark-teal">اطلاعیه‌های مدرسه</h2>
+          </div>
+          <span class="text-xs font-bold text-deep-teal bg-light-cyan/60 px-3 py-1.5 rounded-full">۳ اطلاعیه جدید</span>
+        </div>
+
+        <div class="space-y-3">
+          <details class="bg-ice-white/70 border border-light-cyan rounded-2xl p-4" open>
+            <summary class="font-bold text-sm text-dark-teal cursor-pointer flex items-center justify-between gap-2">
+              <span>جلسه انجمن اولیا و مربیان — پنجشنبه ۲۲ آذر</span>
+              <span class="text-deep-teal text-xs shrink-0"><i class="fa-solid fa-chevron-down"></i></span>
+            </summary>
+            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-7">
+              جلسه هم‌اندیشی و بررسی وضعیت تحصیلی پایه دهم روز پنجشنبه ساعت ۹:۳۰ صبح در سالن اجتماعات مدرسه برگزار می‌شود. حضور یکی از والدین گرامی الزامی است.
+            </p>
+          </details>
+
+          <details class="bg-ice-white/70 border border-light-cyan rounded-2xl p-4">
+            <summary class="font-bold text-sm text-dark-teal cursor-pointer flex items-center justify-between gap-2">
+              <span>انتشار برنامه رسمی امتحانات نوبت اول</span>
+              <span class="text-deep-teal text-xs shrink-0"><i class="fa-solid fa-chevron-down"></i></span>
+            </summary>
+            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-7">
+              امتحانات نوبت اول از تاریخ ۶ دی‌ماه آغاز می‌گردد. لطفاً جهت برنامه‌ریزی مطالعه دانش‌آموز در منزل، برنامه زمان‌بندی را از بخش آموزشی پیگیری فرمایید.
+            </p>
+          </details>
+
+          <details class="bg-ice-white/70 border border-light-cyan rounded-2xl p-4">
+            <summary class="font-bold text-sm text-dark-teal cursor-pointer flex items-center justify-between gap-2">
+              <span>ثبت‌نام کلاس‌های رفع اشکال حسابان و فیزیک</span>
+              <span class="text-deep-teal text-xs shrink-0"><i class="fa-solid fa-chevron-down"></i></span>
+            </summary>
+            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-7">
+              کلاس‌های تقویتی و آمادگی آزمون نوبت اول در روزهای پنجشنبه برگزار می‌شود. برای ثبت‌نام کافی است از طریق فرم روبه‌رو به معاونت آموزشی پیام بدهید.
+            </p>
+          </details>
+        </div>
+      </div>
+
+      <!-- فرم ارسال پیام -->
+      <div class="bg-white rounded-[2rem] p-7 border border-gray-100 shadow-sm">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-11 h-11 rounded-xl bg-light-cyan text-dark-teal flex items-center justify-center text-lg">
+            <i class="fa-solid fa-envelope-open-text"></i>
+          </div>
+          <div>
+            <h2 class="text-lg font-black text-dark-teal">ارتباط مستقیم با مشاور و دبیران</h2>
+            <p class="text-xs text-gray-500 mt-0.5">پیام شما مستقیماً به کارتابل فرد انتخاب‌شده ارسال می‌شود</p>
+          </div>
+        </div>
+
+        <form id="parent-contact-form" class="space-y-4">
+          <div>
+            <label for="teacher-select" class="block text-sm font-bold text-dark-teal mb-1.5">گیرنده پیام</label>
+            <select id="teacher-select" name="teacher"
+              class="w-full bg-ice-white/60 border border-light-cyan rounded-xl px-4 py-2.5 text-sm text-dark-teal focus:outline-none focus:bg-white focus:border-turquoise focus:ring-2 focus:ring-turquoise/30">
+              <option>استاد کریمی — مشاور پایه دهم</option>
+              <option>استاد محمدی — دبیر حسابان</option>
+              <option>استاد نادری — دبیر فیزیک</option>
+              <option>معاونت آموزشی و امور مالی</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="msg-subject" class="block text-sm font-bold text-dark-teal mb-1.5">موضوع پیام</label>
+            <input type="text" id="msg-subject" name="subject" placeholder="مثلاً: هماهنگی جلسه حضوری یا پیگیری نمره"
+              class="w-full bg-ice-white/60 border border-light-cyan rounded-xl px-4 py-2.5 text-sm text-dark-teal placeholder:text-gray-400 focus:outline-none focus:bg-white focus:border-turquoise focus:ring-2 focus:ring-turquoise/30" required />
+          </div>
+
+          <div>
+            <label for="msg-body" class="block text-sm font-bold text-dark-teal mb-1.5">متن پیام</label>
+            <textarea id="msg-body" name="message" rows="3" placeholder="پیام خود را اینجا بنویسید..."
+              class="w-full bg-ice-white/60 border border-light-cyan rounded-xl px-4 py-2.5 text-sm text-dark-teal placeholder:text-gray-400 focus:outline-none focus:bg-white focus:border-turquoise focus:ring-2 focus:ring-turquoise/30" required></textarea>
+          </div>
+
+          <div id="form-feedback" class="hidden bg-[#E0F2F1] text-[#00695C] rounded-xl p-3 text-xs font-bold leading-relaxed"></div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button type="submit"
+              class="bg-deep-teal hover:bg-dark-teal text-white px-6 py-3 rounded-xl text-sm font-bold transition-all duration-300 hover:shadow-lg cursor-pointer inline-flex items-center gap-2">
+              <i class="fa-solid fa-paper-plane text-xs"></i>
+              ارسال پیام
+            </button>
+            <button type="reset"
+              class="bg-light-cyan/60 hover:bg-light-cyan text-dark-teal px-5 py-3 rounded-xl text-sm font-bold transition-colors cursor-pointer">
+              پاک کردن
+            </button>
+          </div>
+        </form>
+
+        <!-- لیست پیام‌های ثبت‌شده -->
+        <div id="sent-messages-box" class="hidden mt-5 pt-4 border-t border-light-cyan/60">
+          <p class="text-xs font-bold text-dark-teal mb-2.5">پیام‌های ارسال‌شده در این نشست:</p>
+          <ul id="sent-messages-list" class="space-y-2"></ul>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ==================== پنجره (Modal) رسید پرداخت ==================== -->
+  <div id="receipt-modal" class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-[2rem] border border-light-cyan max-w-md w-full p-7 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-light-cyan/60 pb-3">
+        <h3 class="text-base font-black text-dark-teal flex items-center gap-2">
+          <i class="fa-solid fa-receipt text-deep-teal"></i>
+          رسید پرداخت شهریه
+        </h3>
+        <button type="button" id="close-receipt-modal" class="text-gray-400 hover:text-dark-teal text-xl font-bold cursor-pointer px-2">×</button>
+      </div>
+      <div class="space-y-2.5 text-sm">
+        <div class="flex justify-between">
+          <span class="text-gray-500">نام دانش‌آموز:</span>
+          <strong class="text-dark-teal">امیرحسین رضایی</strong>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-gray-500">بابت:</span>
+          <strong id="receipt-title" class="text-dark-teal"></strong>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-gray-500">تاریخ پرداخت:</span>
+          <strong id="receipt-date" class="text-dark-teal"></strong>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-gray-500">مبلغ پرداختی:</span>
+          <strong id="receipt-amount" class="text-deep-teal"></strong>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-gray-500">کد پیگیری:</span>
+          <strong id="receipt-code" class="text-dark-teal"></strong>
+        </div>
+      </div>
+      <div class="bg-[#E0F2F1] text-[#00695C] rounded-xl p-3 text-center text-xs font-bold">
+        <i class="fa-solid fa-circle-check ml-1"></i>
+        تأیید شده توسط واحد مالی سامانه دانش نوین
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER (دقیقاً هماهنگ با صفحه اصلی سایت) ==================== -->
+  <footer class="bg-dark-teal text-white pt-16 pb-8 px-6 mt-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-12 pb-12 border-b border-white/10">
+
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-turquoise text-dark-teal flex items-center justify-center text-xl">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div>
+              <h3 class="font-black text-xl">دانش نوین</h3>
+              <p class="text-xs text-light-cyan">پنل اختصاصی اولیا</p>
+            </div>
+          </div>
+          <p class="text-light-cyan text-sm leading-8">
+            بستری یکپارچه برای همراهی هوشمند اولیا با مسیر تحصیلی فرزندان و ارتباط مؤثر با معلمان و مشاوران مدرسه.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-lg mb-6">دسترسی سریع پنل</h3>
+          <ul class="space-y-4 text-sm text-light-cyan">
+            <li><a href="#hero-panel" class="inline-block transition-all duration-300 hover:text-turquoise hover:-translate-x-1">نمای کلی</a></li>
+            <li><a href="#academic" class="inline-block transition-all duration-300 hover:text-turquoise hover:-translate-x-1">کارنامه و برنامه هفتگی</a></li>
+            <li><a href="#attendance" class="inline-block transition-all duration-300 hover:text-turquoise hover:-translate-x-1">حضور و غیاب و امتحانات</a></li>
+            <li><a href="#tuition" class="inline-block transition-all duration-300 hover:text-turquoise hover:-translate-x-1">وضعیت شهریه</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-lg mb-6">ارتباط با ما</h3>
+          <p class="text-sm text-light-cyan leading-8">
+            برای دریافت اطلاعات بیشتر یا پیگیری امور آموزشی دانش‌آموز، از راه‌های ارتباطی مدرسه استفاده کنید.
+          </p>
+          <div class="flex gap-3 mt-5">
+            <a href="#" class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center transition-all duration-300 hover:bg-turquoise hover:text-dark-teal hover:-translate-y-1 hover:rotate-[-10deg] hover:scale-110">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center transition-all duration-300 hover:bg-turquoise hover:text-dark-teal hover:-translate-y-1 hover:rotate-[-10deg] hover:scale-110">
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 text-xs text-light-cyan">
+        <p>© تمامی حقوق برای سامانه دانش نوین محفوظ است.</p>
+        <p>بخش پنل اختصاصی اولیا — طراحی هماهنگ با تم Teal Harmony</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- اسکریپت تعاملی پنل اولیا -->
+  <script src="./src/script.js"></script>
+</body>
+
+</html>

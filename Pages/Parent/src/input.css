@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================
+   پالت رنگی رسمی تیم دانش نوین: Teal Harmony
+========================================================= */
+:root {
+  --ice-white: #E0F7FA;
+  --light-cyan: #B2EBF2;
+  --aqua: #4DD0E1;
+  --turquoise: #26C6DA;
+  --deep-teal: #00838F;
+  --dark-teal: #006064;
+  --font-vazir: 'Vazirmatn', Tahoma, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-vazir);
+  background-color: var(--ice-white);
+  color: var(--dark-teal);
+}
+
+/* ==================== منوی موبایل ==================== */
+.mobile-menu {
+  display: none;
+}
+
+.menu-checkbox:checked ~ .mobile-menu {
+  display: block;
+}
+
+/* ==================== نشانگر زنده حضور امروز ==================== */
+.pulse-dot {
+  background-color: #26C6DA;
+  box-shadow: 0 0 0 0 rgba(38, 198, 218, 0.7);
+  animation: pulse-cyan 1.8s infinite;
+}
+
+@keyframes pulse-cyan {
+  0% {
+    box-shadow: 0 0 0 0 rgba(38, 198, 218, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(38, 198, 218, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(38, 198, 218, 0);
+  }
+}
+
+/* ==================== حلقه گرافیکی معدل ==================== */
+.gpa-ring {
+  background: conic-gradient(var(--turquoise) 0% 96.75%, rgba(178, 235, 242, 0.25) 96.75% 100%);
+  box-shadow: 0 10px 28px rgba(0, 96, 100, 0.28);
+}
+
+.gpa-ring-inner {
+  background-color: var(--dark-teal);
+}
+
+/* ==================== نمودار پیشرفت ماهانه ==================== */
+.bar-track {
+  background-color: var(--ice-white);
+  border: 1px solid var(--light-cyan);
+}
+
+.chart-bar {
+  background: linear-gradient(180deg, var(--aqua) 0%, var(--deep-teal) 100%);
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.chart-bar-active {
+  background: linear-gradient(180deg, var(--turquoise) 0%, var(--dark-teal) 100%);
+}
+
+.chart-bar:hover {
+  transform: scaleY(1.03);
+  filter: brightness(1.06);
+}
+
+/* ==================== تب‌های تعاملی کارنامه و برنامه هفتگی ==================== */
+.tab-panel {
+  display: none;
+}
+
+#tab-grades:checked ~ .panel-grades {
+  display: block;
+}
+
+#tab-schedule:checked ~ .panel-schedule {
+  display: block;
+}
+
+#tab-grades:checked ~ div .tab-btn-grades,
+#tab-schedule:checked ~ div .tab-btn-schedule {
+  background-color: var(--dark-teal);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 96, 100, 0.2);
+}
+
+/* ==================== خط زمانی (Timeline) ==================== */
+.timeline-list {
+  border-right: 2px solid var(--light-cyan);
+}
+
+.timeline-dot {
+  position: absolute;
+  right: -31px;
+  top: 18px;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  border: 2.5px solid var(--deep-teal);
+}
+
+.timeline-dot-active {
+  background-color: var(--turquoise);
+  border-color: var(--dark-teal);
+  box-shadow: 0 0 0 4px rgba(38, 198, 218, 0.3);
+}
+
+/* ==================== اطلاعیه‌های بازشونده ==================== */
+details summary {
+  list-style: none;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ==================== پنجره رسید پرداخت ==================== */
+.modal-backdrop {
+  background-color: rgba(0, 96, 100, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+/* ==================== استایل چاپ کارنامه ==================== */
+@media print {
+  header,
+  footer,
+  #hero-panel,
+  #progress,
+  #attendance,
+  #tuition,
+  #contact,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #FFFFFF !important;
+  }
+}
