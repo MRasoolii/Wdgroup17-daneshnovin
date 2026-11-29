@@ -952,3 +952,67 @@
 html{scroll-behavior:smooth}body{font-family:var(--font-vazir);background-color:#E0F7FA;color:#00838F}
 .bg-ice-white,.bg-paper{background-color:#E0F7FA!important}.bg-light-cyan,.bg-mist{background-color:#B2EBF2!important}.bg-aqua{background-color:#4DD0E1!important}.bg-turquoise{background-color:#26C6DA!important}.bg-deep-teal,.bg-teal{background-color:#00838F!important}.bg-dark-teal,.bg-ink{background-color:#006064!important}.text-ice-white{color:#E0F7FA!important}.text-light-cyan,.text-teal-100{color:#B2EBF2!important}.text-aqua{color:#4DD0E1!important}.text-turquoise{color:#26C6DA!important}.text-deep-teal,.text-teal{color:#00838F!important}.text-dark-teal,.text-ink{color:#006064!important}.border-light-cyan,.border-turquoise{border-color:#B2EBF2!important}
 input:not([type=checkbox]):not([type=radio]):not([type=submit]),select,textarea{box-sizing:border-box;border:1px solid #B2EBF2;border-radius:.8rem;background:#E0F7FA;color:#00838F;font:inherit}input:focus,select:focus,textarea:focus{outline:none;border-color:#00838F;box-shadow:0 0 0 4px rgba(0,131,143,.12)}input[type=checkbox],input[type=radio]{accent-color:#00838F}
+
+/* Danesh Novin - Desktop Layout Fix */
+/* Preserve existing colors and mobile design */
+
+@media screen and (min-width: 640px) {
+  .sm\:px-8 {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .sm\:p-9 {
+    padding: 2.25rem;
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  #login {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 2.5rem;
+    padding: 6rem 3rem;
+    align-items: center;
+  }
+
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .lg\:px-12 {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+
+  .lg\:py-24 {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  #login {
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
