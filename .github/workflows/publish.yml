@@ -1,0 +1,55 @@
+name: انتشار وب‌سایت
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: دریافت کدها
+        uses: actions/checkout@v4
+
+      - name: آماده‌سازی صفحات
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: نصب ابزارهای تیلویند
+        run: npm install --no-save --no-package-lock tailwindcss@4.1.11 @tailwindcss/cli@4.1.11
+
+      - name: ساخت فایل CSS تیلویند
+        run: ./node_modules/.bin/tailwindcss -i ./src/input.css -o ./assets/tailwind.css --minify
+
+      - name: بررسی خروجی CSS
+        run: test -s ./assets/tailwind.css && grep -q 'min-h-screen' ./assets/tailwind.css
+
+      - name: حذف ابزارهای موقت
+        run: rm -rf node_modules
+
+      - name: آماده‌سازی خروجی وب‌سایت
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: انتشار در گیت‌هاب پیجز
+        id: deployment
+        uses: actions/deploy-pages@v4
