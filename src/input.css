@@ -92,3 +92,8 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--harmony-teal);
 .hover\\:text-deep-teal:hover, .hover\\:text-teal:hover {
   color: #00838F !important;
 }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
