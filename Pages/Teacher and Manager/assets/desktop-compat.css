@@ -1,0 +1,72 @@
+/* Danesh Novin desktop layout correction
+   Load this file AFTER assets/tailwind.css and src/input.css.
+   Keeps the existing colors, Persian text, and mobile layout. */
+
+@media screen and (min-width: 1024px) {
+  /* Main employee login area: use the two-column desktop composition. */
+  #login {
+    display: grid !important;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr) !important;
+    align-items: center;
+    gap: clamp(2rem, 4vw, 4rem) !important;
+    width: min(100% - 4rem, 80rem);
+    max-width: 80rem !important;
+    margin-inline: auto !important;
+    padding: clamp(3rem, 5vw, 6rem) clamp(1.5rem, 3vw, 3rem) !important;
+  }
+
+  /* Keep the two login panels balanced and prevent narrow tablet-like cards. */
+  #login > div {
+    min-width: 0;
+    width: 100%;
+  }
+
+  #login > div:first-child {
+    padding: clamp(2rem, 3vw, 3rem);
+  }
+
+  #login > div:last-child {
+    padding: clamp(2rem, 3vw, 3rem);
+  }
+
+  /* Make the illustration scale naturally on a desktop screen. */
+  #login [role="img"] {
+    width: min(100%, 15rem);
+    max-width: 15rem;
+    margin-inline: auto;
+  }
+
+  /* Wider page content on desktop without stretching text excessively. */
+  main {
+    width: 100%;
+  }
+
+  main > section,
+  main > div {
+    max-width: 80rem;
+    margin-inline: auto;
+  }
+
+  /* Header content should use the available desktop width. */
+  header > div {
+    width: min(100% - 4rem, 80rem);
+    margin-inline: auto;
+  }
+}
+
+/* Medium screens: retain a comfortable two-column layout when space allows. */
+@media screen and (min-width: 768px) and (max-width: 1023.98px) {
+  #login {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* Small screens: keep the original stacked mobile layout. */
+@media screen and (max-width: 767.98px) {
+  #login {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
