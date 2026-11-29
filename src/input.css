@@ -1,8 +1,8 @@
-@import "tailwind.config.js"
-@source "../teacher-login.html";
-@source "../admin-login.html";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-/* Exact six-color Teal Harmony palette from the Asal-Farazandeh reference branch. */
+/* Teal Harmony Color Palette */
 :root {
   --ice-white: #E0F7FA;
   --light-cyan: #B2EBF2;
@@ -11,87 +11,150 @@
   --dark-teal: #006064;
   --deep-teal: #00838F;
   --harmony-teal: #00838F;
+
   --font-vazir: 'Vazirmatn', Tahoma, sans-serif;
   --field-bg: #E0F7FA;
   --field-border: #B2EBF2;
 }
-@theme {
-  --color-ice-white: #E0F7FA;
-  --color-light-cyan: #B2EBF2;
-  --color-aqua: #4DD0E1;
-  --color-turquoise: #26C6DA;
-  --color-deep-teal: #00838F;
-  --color-dark-teal: #006064;
-  --color-paper: #E0F7FA;
-  --color-mist: #B2EBF2;
-  --color-teal-50: #E0F7FA;
-  --color-teal-100: #B2EBF2;
-  --color-teal: #00838F;
-  --color-ink: #006064;
-  --shadow-soft: 0 24px 70px rgba(0, 131, 143, .10);
+
+html {
+  scroll-behavior: smooth;
 }
-html { scroll-behavior: smooth; }
+
 body {
   font-family: var(--font-vazir);
   background-color: var(--ice-white);
   color: var(--deep-teal);
 }
+
 /* Buttons */
-button, .button, [role="button"], a.button {
+button,
+.button,
+[role="button"],
+a.button {
   border-radius: .85rem;
   font-family: inherit;
   font-weight: 700;
-  transition: background-color .22s ease, color .22s ease, border-color .22s ease, box-shadow .22s ease, transform .22s ease;
+  transition: background-color .22s ease, color .22s ease,
+    border-color .22s ease, box-shadow .22s ease, transform .22s ease;
 }
-button:not(:disabled):hover, .button:hover, [role="button"]:hover {
+
+button:not(:disabled):hover,
+.button:hover,
+[role="button"]:hover {
   box-shadow: 0 8px 20px rgba(0, 131, 143, .12);
 }
-button:focus-visible, a:focus-visible, [role="button"]:focus-visible {
+
+button:focus-visible,
+a:focus-visible,
+[role="button"]:focus-visible {
   outline: 3px solid rgba(0, 131, 143, .28);
   outline-offset: 3px;
 }
-/* Inputs, selects and textareas */
-input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]), select, textarea {
+
+/* Inputs */
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+select,
+textarea {
   box-sizing: border-box;
   border: 1px solid var(--field-border);
   border-radius: .8rem;
   background: var(--field-bg);
   color: var(--deep-teal);
   font: inherit;
-  transition: border-color .2s ease, background-color .2s ease, box-shadow .2s ease;
+  transition: border-color .2s ease, background-color .2s ease,
+    box-shadow .2s ease;
 }
-input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):focus, select:focus, textarea:focus {
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):focus,
+select:focus,
+textarea:focus {
   border-color: var(--harmony-teal);
   background: #fff;
   outline: none;
   box-shadow: 0 0 0 4px rgba(0, 131, 143, .12);
 }
-input::placeholder, textarea::placeholder { color: #668A8E; opacity: 1; }
-input[type="checkbox"], input[type="radio"] { accent-color: var(--harmony-teal); }
-/* Existing utility classes map to the refreshed palette */
-.bg-ice-white, .bg-paper { background-color: #E0F7FA !important; }
-.bg-light-cyan, .bg-mist { background-color: #B2EBF2 !important; }
-.bg-aqua { background-color: #4DD0E1 !important; }
-.bg-turquoise { background-color: #26C6DA !important; }
-.bg-deep-teal { background-color: #00838F !important; }
-.bg-dark-teal, .bg-ink { background-color: #006064 !important; }
-.text-ice-white { color: #E0F7FA !important; }
-.text-light-cyan, .text-teal-100 { color: #B2EBF2 !important; }
-.text-aqua { color: #4DD0E1 !important; }
-.text-turquoise { color: #26C6DA !important; }
-.text-deep-teal, .text-teal { color: #00838F !important; }
-.text-dark-teal, .text-ink { color: #006064 !important; }
-.border-light-cyan, .border-turquoise { border-color: #B2EBF2 !important; }
 
-/* Hover accents follow the Harmony Teal used in the reference login screen. */
-.hover\\:bg-deep-teal:hover, .hover\\:bg-teal:hover {
+input::placeholder,
+textarea::placeholder {
+  color: #668A8E;
+  opacity: 1;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--harmony-teal);
+}
+
+/* Background Colors */
+.bg-ice-white,
+.bg-paper {
+  background-color: #E0F7FA !important;
+}
+
+.bg-light-cyan,
+.bg-mist {
+  background-color: #B2EBF2 !important;
+}
+
+.bg-aqua {
+  background-color: #4DD0E1 !important;
+}
+
+.bg-turquoise {
+  background-color: #26C6DA !important;
+}
+
+.bg-deep-teal {
   background-color: #00838F !important;
 }
-.hover\\:text-deep-teal:hover, .hover\\:text-teal:hover {
+
+.bg-dark-teal,
+.bg-ink {
+  background-color: #006064 !important;
+}
+
+/* Text Colors */
+.text-ice-white {
+  color: #E0F7FA !important;
+}
+
+.text-light-cyan,
+.text-teal-100 {
+  color: #B2EBF2 !important;
+}
+
+.text-aqua {
+  color: #4DD0E1 !important;
+}
+
+.text-turquoise {
+  color: #26C6DA !important;
+}
+
+.text-deep-teal,
+.text-teal {
   color: #00838F !important;
 }
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+.text-dark-teal,
+.text-ink {
+  color: #006064 !important;
+}
 
+/* Border Colors */
+.border-light-cyan,
+.border-turquoise {
+  border-color: #B2EBF2 !important;
+}
+
+/* Hover Effects */
+.hover\:bg-deep-teal:hover,
+.hover\:bg-teal:hover {
+  background-color: #00838F !important;
+}
+
+.hover\:text-deep-teal:hover,
+.hover\:text-teal:hover {
+  color: #00838F !important;
+}
