@@ -1,8 +1,6 @@
-@import "tailwindcss";
-@source "../index.html";
-@source "../teacher.html";
-@source "../manager.html";
-@source "../deputy.html";
+@import "tailwind.config.js"
+@source "../teacher-login.html";
+@source "../admin-login.html";
 
 /* Exact six-color Teal Harmony palette from the Asal-Farazandeh reference branch. */
 :root {
