@@ -5,6 +5,10 @@ module.exports = {
     "./pages/**/*.html",
     "./src/**/*.{html,js}",
   ],
+  safelist: [
+  'max-w-5xl',
+  'md:grid-cols-2',
+],
   theme: {
     extend: {
       fontFamily: {
