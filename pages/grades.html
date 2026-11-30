@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#006064"><meta name="description" content="پنل دانش‌آموز سامانه مدیریت مدرسه">
+  <title>نمرات و کارنامه | مدرسه من</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="../src/output.css" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-slate-50 font-sans text-darkteal">
+<div class="min-h-screen">
+  <aside class="sidebar">
+    <a href="../index.html" class="brand"><span class="brand-mark">⌂</span><span><b>مدرسه من</b><small>سامانه مدیریت آموزشی</small></span></a>
+    <div class="student-mini"><span class="student-avatar">آم</span><span><b>آرمان محمدی</b><small>دانش‌آموز پایه دهم</small></span><i></i></div>
+    <p class="nav-caption">منوی اصلی</p><nav class="nav-list"><a class="nav-link " href="../index.html"><span class="nav-icon">▦</span><span>داشبورد</span></a>
+<a class="nav-link " href="schedule.html"><span class="nav-icon">▣</span><span>برنامه هفتگی</span></a>
+<a class="nav-link active" href="grades.html"><span class="nav-icon">↗</span><span>نمرات و کارنامه</span></a>
+<a class="nav-link " href="attendance.html"><span class="nav-icon">✓</span><span>حضور و غیاب</span></a>
+<a class="nav-link " href="homework.html"><span class="nav-icon">▤</span><span>تکالیف</span></a>
+<a class="nav-link " href="announcements.html"><span class="nav-icon">⚑</span><span>اطلاعیه‌ها</span></a>
+<a class="nav-link " href="profile.html"><span class="nav-icon">♙</span><span>پروفایل من</span></a></nav>
+    <div class="sidebar-help"><span class="help-mark">؟</span><b>به راهنمایی نیاز داری؟</b><p>برای راهنمای استفاده از سامانه با مدرسه در ارتباط باش.</p><a href="mailto:school@example.com">ارتباط با مدرسه</a></div>
+    <div class="sidebar-bottom"><span class="text-xs text-cyan-100/70">نسخه نمایشی پنل دانش‌آموز</span></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><div><p class="text-xs text-slate-400">یکشنبه، ۹ آذر ۱۴۰۵</p><h1 class="mt-1 text-lg font-extrabold text-darkteal">نمرات و کارنامه</h1></div><div class="flex items-center gap-3"><span class="hidden text-xs text-slate-500 sm:inline">نیم‌سال اول ۱۴۰۵–۱۴۰۶</span><span class="top-avatar">آم</span></div></header>
+    <div class="page-wrap">
+<div class="section-title page-title"><div><h2>نمرات و کارنامه</h2><p>وضعیت تحصیلی و میانگین نمرات درس‌ها</p></div><span class="chip">نیم‌سال اول ۱۴۰۵–۱۴۰۶</span></div>
+<div class="grid gap-4 md:grid-cols-3 mb-5"><div class="grade-highlight"><span>معدل کل نیم‌سال</span><strong>۱۸٫۷۵</strong><small>از ۲۰</small><div class="progress mt-3"><span style="width:93.75%"></span></div></div><div class="summary-tile"><span class="stat-icon bg-cyan-50 text-deepteal">✓</span><div><small>تعداد درس‌ها</small><b>۸ درس</b></div></div><div class="summary-tile"><span class="stat-icon bg-emerald-50 text-emerald-700">★</span><div><small>بالاترین نمره</small><b>۱۹٫۵</b></div></div></div>
+<section class="panel-card"><div class="card-heading mb-5"><div><h3>ریز نمرات</h3><p>نمرات ثبت‌شده تا امروز</p></div><span class="chip">همه درس‌ها</span></div><div class="overflow-x-auto"><table class="data-table min-w-[650px]"><thead><tr><th>نام درس</th><th>دبیر</th><th>مستمر</th><th>پایانی</th><th>میانگین</th><th>وضعیت</th></tr></thead><tbody>
+<tr><td>ریاضی</td><td>آقای رضایی</td><td>۱۹</td><td>۱۸</td><td><b>۱۸٫۵</b></td><td><span class="status status-good">خیلی خوب</span></td></tr>
+<tr><td>ادبیات فارسی</td><td>خانم احمدی</td><td>۱۹</td><td>۱۹٫۵</td><td><b>۱۹٫۲۵</b></td><td><span class="status status-good">عالی</span></td></tr>
+<tr><td>فیزیک</td><td>آقای کریمی</td><td>۱۸</td><td>۱۷</td><td><b>۱۷٫۵</b></td><td><span class="status status-good">خوب</span></td></tr>
+<tr><td>شیمی</td><td>خانم صالحی</td><td>۱۸٫۵</td><td>۱۹</td><td><b>۱۸٫۷۵</b></td><td><span class="status status-good">خیلی خوب</span></td></tr>
+<tr><td>زبان انگلیسی</td><td>خانم موسوی</td><td>۱۹</td><td>۱۸٫۵</td><td><b>۱۸٫۷۵</b></td><td><span class="status status-good">خیلی خوب</span></td></tr>
+<tr><td>دین و زندگی</td><td>آقای مرادی</td><td>۱۸</td><td>۱۹</td><td><b>۱۸٫۵</b></td><td><span class="status status-good">خیلی خوب</span></td></tr>
+</tbody></table></div></section>
+
+      <footer class="footer"><span>© ۱۴۰۵ مدرسه من · سامانه مدیریت آموزشی</span><span>طراحی‌شده برای تجربه بهتر یادگیری <b>♥</b></span></footer>
+    </div>
+  </main>
+</div>
+</body></html>
