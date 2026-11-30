@@ -1,0 +1,53 @@
+name: انتشار وب‌سایت
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: دریافت کدها
+        uses: actions/checkout@v4
+
+      - name: نصب Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: نصب وابستگی‌ها
+        run: npm install
+
+      - name: ساخت فایل CSS
+        run: npm run build
+
+      - name: آماده‌سازی صفحات
+        uses: actions/configure-pages@v5
+
+      - name: آماده‌سازی خروجی وب‌سایت
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: انتشار در گیت‌هاب پیجز
+        id: deployment
+        uses: actions/deploy-pages@v4

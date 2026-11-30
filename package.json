@@ -9,5 +9,18 @@
   "devDependencies": {
     "tailwindcss": "^4.1.0",
     "@tailwindcss/cli": "^4.1.0"
+  "name": "daneshnovin",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -c ./tailwind.config.js -i ./src/input.css -o ./src/output.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
   }
 }
