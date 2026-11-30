@@ -1,15 +1,7 @@
 
-@import "tailwindcss";
-
-@theme {
-  --color-ice: #E0F7FA;
-  --color-darkteal: #006064;
-  --color-deepteal: #00838F;
-  --color-turquoise: #26C6DA;
-  --color-lightcyan: #B2EBF2;
-  --color-aqua: #4DD0E1;
-  --font-sans: "Vazirmatn", sans-serif;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 @layer base {
   html { direction: rtl; }
@@ -106,9 +98,7 @@
   @media (max-width: 900px) { .sidebar { @apply w-56; } .main-area { @apply mr-56; } .page-wrap { @apply px-5; } }
   @media (max-width: 700px) { .sidebar { @apply static w-full; } .main-area { @apply mr-0; } .topbar { @apply h-16 px-4; } .page-wrap { @apply px-3 py-5; } .hero-decoration { @apply opacity-20; } .footer { @apply flex-col; } }
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+}
 
 /* Teal Harmony Color Palette */
 :root {
