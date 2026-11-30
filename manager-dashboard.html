@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="داشبورد مدیریت مدرسه دانش‌نوین">
+  <title>داشبورد مدیر مدرسه | دانش‌نوین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">د</span><span><strong>دانش‌نوین</strong><small>سامانه مدیریت مدرسه</small></span></a>
+    <div class="top-actions"><span class="today">پنل مدیریت</span><div class="avatar">م</div></div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="profile"><div class="profile-avatar">م</div><strong>مدیر مدرسه</strong><span>خوش آمدید</span></div>
+      <nav class="nav">
+        <a class="active" href="#overview">▦ <span>نمای کلی</span></a>
+        <a href="#students">♙ <span>دانش‌آموزان</span></a>
+        <a href="#teachers">♧ <span>معلمان</span></a>
+        <a href="#classes">▤ <span>کلاس‌ها و پایه‌ها</span></a>
+        <a href="#attendance">◷ <span>حضور و غیاب</span></a>
+        <a href="#reports">▥ <span>گزارش‌ها</span></a>
+        <a href="#announcements">✉ <span>اطلاعیه‌ها</span></a>
+      </nav>
+      <div class="sidebar-note"><strong>دانش‌نوین</strong><p>مدیریت هوشمند، آموزش بهتر</p></div>
+    </aside>
+    <main class="main" id="overview">
+      <div class="page-heading"><div><p class="eyebrow">مدیریت مدرسه</p><h1>داشبورد مدیر</h1><p class="muted">نمای کلی وضعیت آموزشی و اجرایی مدرسه</p></div><button class="button">＋ افزودن اطلاعیه</button></div>
+      <section class="stats">
+        <article class="stat-card"><span class="stat-icon cyan">♙</span><div><span>کل دانش‌آموزان</span><strong>۸۴۰</strong><small>در تمام پایه‌ها</small></div></article>
+        <article class="stat-card"><span class="stat-icon teal">♧</span><div><span>کادر آموزشی</span><strong>۵۶</strong><small>معلمان و معاونان</small></div></article>
+        <article class="stat-card"><span class="stat-icon blue">▤</span><div><span>کلاس‌های فعال</span><strong>۲۸</strong><small>در سال تحصیلی جاری</small></div></article>
+        <article class="stat-card"><span class="stat-icon mint">◷</span><div><span>میانگین حضور امروز</span><strong>۹۶٪</strong><small>بر اساس ثبت حضور</small></div></article>
+      </section>
+      <section class="content-grid">
+        <article class="panel wide" id="attendance"><div class="panel-heading"><div><h2>وضعیت حضور و غیاب</h2><p>خلاصه ثبت حضور امروز</p></div><span class="tag">امروز</span></div><div class="attendance-bar"><span style="width:96%"></span></div><div class="legend"><span><i class="dot present"></i>حاضر <b>۹۶٪</b></span><span><i class="dot absent"></i>غایب <b>۴٪</b></span></div><div class="notice"><strong>یادآوری</strong><p>وضعیت حضور کلاس‌ها را بررسی کنید و موارد ثبت‌نشده را پیگیری نمایید.</p></div></article>
+        <article class="panel" id="announcements"><div class="panel-heading"><div><h2>اطلاعیه‌های اخیر</h2><p>پیام‌های مدرسه</p></div></div><div class="list-row"><span class="list-icon">✉</span><div><strong>جلسه شورای آموزشی</strong><small>برای اعضای کادر آموزشی</small></div></div><div class="list-row"><span class="list-icon">◷</span><div><strong>برنامه امتحانات</strong><small>بررسی و تأیید برنامه</small></div></div><div class="list-row"><span class="list-icon">▣</span><div><strong>به‌روزرسانی برنامه هفتگی</strong><small>اطلاع‌رسانی به دانش‌آموزان</small></div></div></article>
+        <article class="panel" id="students"><div class="panel-heading"><div><h2>دسترسی سریع</h2><p>ابزارهای پرکاربرد مدیر</p></div></div><div class="quick-links"><a href="#students">مدیریت دانش‌آموزان <b>←</b></a><a href="#teachers">مدیریت معلمان <b>←</b></a><a href="#classes">تعریف کلاس جدید <b>←</b></a><a href="#reports">دریافت گزارش‌ها <b>←</b></a></div></article>
+        <article class="panel" id="reports"><div class="panel-heading"><div><h2>گزارش عملکرد</h2><p>شاخص‌های نمونه مدرسه</p></div></div><div class="metric"><span>پیشرفت آموزشی</span><strong>۸۸٪</strong><div class="mini-track"><i style="width:88%"></i></div></div><div class="metric"><span>تکمیل ثبت نمرات</span><strong>۷۴٪</strong><div class="mini-track"><i style="width:74%"></i></div></div><div class="metric"><span>ثبت حضور کلاس‌ها</span><strong>۹۶٪</strong><div class="mini-track"><i style="width:96%"></i></div></div></article>
+      </section>
+      <footer class="footer">دانش‌نوین · سامانه مدیریت و آموزش</footer>
+    </main>
+  </div>
+</body>
+</html>
