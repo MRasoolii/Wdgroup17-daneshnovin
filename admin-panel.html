@@ -1,0 +1,1182 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="پنلپ مدیریت مدرسه دانش‌نوین">
+    <title>پنل مدیریت | دانش‌نوین</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="teacher-dashboard admin-dashboard">
+
+<header class="topbar">
+    <a class="brand" href="../index.html">
+        <span class="brand-mark">د</span>
+        <span>
+            <strong>دانش‌نوین</strong>
+            <small>سامانه مدیریت مدرسه</small>
+        </span>
+    </a>
+
+    <div class="top-actions">
+        <span class="today">
+            <i class="fa-regular fa-calendar"></i>
+            پنل مدیریت
+        </span>
+
+        <a href="#notifications" class="admin-notification" aria-label="اعلان‌ها">
+            <i class="fa-regular fa-bell"></i>
+            <span class="notification-dot"></span>
+        </a>
+
+        <div class="avatar">م</div>
+    </div>
+</header>
+
+<div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="profile">
+            <div class="profile-avatar">م</div>
+            <strong>جناب آقای محمد اسماعیلی<br>مدیریت مدرسه کوشش</strong>
+            <span>مدیریت و نظارت آموزشی</span>
+        </div>
+
+        <nav class="nav" aria-label="منوی پنل مدیریت">
+
+            <p class="nav-caption">پنل</p>
+
+            <a class="active" href="#overview">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>نمای کلی</span>
+            </a>
+
+            <a href="#school-pulse">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <span>نبض مدرسه</span>
+            </a>
+
+            <p class="nav-caption">مدیریت آموزشی</p>
+
+            <a href="#students">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>دانش‌آموزان</span>
+            </a>
+
+            <a href="#teachers">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <span>معلمان و کارکنان</span>
+            </a>
+
+            <a href="#classes">
+                <i class="fa-solid fa-school"></i>
+                <span>کلاس‌ها و پایه‌ها</span>
+            </a>
+
+            <a href="#attendance">
+                <i class="fa-solid fa-clipboard-user"></i>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="#performance">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>عملکرد تحصیلی</span>
+            </a>
+
+            <p class="nav-caption">مدیریت مدرسه</p>
+
+            <a href="#calendar">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>تقویم مدرسه</span>
+            </a>
+
+            <a href="#announcements">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span>اطلاعیه‌ها</span>
+            </a>
+
+            <a href="#notifications">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span>مرکز هشدارها</span>
+                <span class="nav-badge">۴</span>
+            </a>
+
+            <a href="#reports">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>گزارش‌های مدیریتی</span>
+            </a>
+
+            <p class="nav-caption">حساب کاربری</p>
+
+            <a href="#settings">
+                <i class="fa-solid fa-gear"></i>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="../index.html">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-note">
+            <div class="sidebar-note-icon">
+                <i class="fa-solid fa-lightbulb"></i>
+            </div>
+            <strong>دانش‌نوین</strong>
+            <p>مدیریت هوشمند، آموزش بهتر</p>
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="main" id="overview">
+
+        <!-- Heading -->
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">مدیریت و راهبری مدرسه</p>
+                <h1>پنل مدیر</h1>
+                <p class="muted">
+                    تصویر جامعی از وضعیت آموزشی و اجرایی مدرسه داشته باشید.
+                </p>
+            </div>
+
+            <div class="admin-heading-actions">
+                <button class="button secondary-button" type="button">
+                    <i class="fa-solid fa-download"></i>
+                    خروجی گزارش
+                </button>
+
+                <button class="button" type="button">
+                    <i class="fa-solid fa-plus"></i>
+                    افزودن اطلاعیه
+                </button>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <section class="stats" id="students">
+
+            <article class="stat-card">
+                <span class="stat-icon cyan">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </span>
+                <div>
+                    <span>کل دانش‌آموزان</span>
+                    <strong>۸۴۰</strong>
+                    <small class="stat-positive">
+                        <i class="fa-solid fa-arrow-up"></i>
+                        ۱۲٪ افزایش نسبت به سال قبل
+                    </small>
+                </div>
+            </article>
+
+            <article class="stat-card" id="teachers">
+                <span class="stat-icon teal">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                </span>
+                <div>
+                    <span>کادر آموزشی</span>
+                    <strong>۵۶</strong>
+                    <small>۴۸ معلم · ۸ معاون و کادر</small>
+                </div>
+            </article>
+
+            <article class="stat-card" id="classes">
+                <span class="stat-icon blue">
+                    <i class="fa-solid fa-school"></i>
+                </span>
+                <div>
+                    <span>کلاس‌های فعال</span>
+                    <strong>۲۸</strong>
+                    <small>در ۳ مقطع تحصیلی</small>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-icon mint">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </span>
+                <div>
+                    <span>میانگین حضور امروز</span>
+                    <strong>۹۶٪</strong>
+                    <small>۸۰۶ نفر حاضر</small>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- School Pulse -->
+        <section class="admin-section" id="school-pulse">
+
+            <div class="section-title">
+                <div>
+                    <p class="eyebrow">SCHOOL PULSE</p>
+                    <h2>نبض مدرسه</h2>
+                    <p class="muted">نگاهی سریع به سلامت کلی مجموعه</p>
+                </div>
+
+                <span class="tag pulse-tag">
+                    <i class="fa-solid fa-circle"></i>
+                    وضعیت کلی مطلوب
+                </span>
+            </div>
+
+            <div class="pulse-grid">
+
+                <article class="pulse-card">
+                    <div class="pulse-card-top">
+                        <span class="pulse-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </span>
+                        <span class="pulse-label">آموزشی</span>
+                    </div>
+                    <strong>۸۸٪</strong>
+                    <p>پیشرفت تحصیلی</p>
+                    <div class="pulse-track">
+                        <span style="width:88%"></span>
+                    </div>
+                </article>
+
+                <article class="pulse-card">
+                    <div class="pulse-card-top">
+                        <span class="pulse-icon">
+                            <i class="fa-solid fa-user-check"></i>
+                        </span>
+                        <span class="pulse-label">حضور</span>
+                    </div>
+                    <strong>۹۶٪</strong>
+                    <p>میانگین حضور دانش‌آموزان</p>
+                    <div class="pulse-track">
+                        <span style="width:96%"></span>
+                    </div>
+                </article>
+
+                <article class="pulse-card">
+                    <div class="pulse-card-top">
+                        <span class="pulse-icon">
+                            <i class="fa-solid fa-people-group"></i>
+                        </span>
+                        <span class="pulse-label">منابع انسانی</span>
+                    </div>
+                    <strong>۹۲٪</strong>
+                    <p>تکمیل فعالیت‌های معلمان</p>
+                    <div class="pulse-track">
+                        <span style="width:92%"></span>
+                    </div>
+                </article>
+
+                <article class="pulse-card">
+                    <div class="pulse-card-top">
+                        <span class="pulse-icon">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                        </span>
+                        <span class="pulse-label">اجرایی</span>
+                    </div>
+                    <strong>۸۴٪</strong>
+                    <p>تکمیل امور اجرایی</p>
+                    <div class="pulse-track">
+                        <span style="width:84%"></span>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Main Content -->
+        <section class="content-grid">
+
+            <!-- Smart alerts -->
+            <article class="panel wide" id="notifications">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>
+                            <i class="fa-solid fa-bell panel-heading-icon"></i>
+                            مرکز هشدارها
+                        </h2>
+                        <p>مواردی که نیاز به بررسی مدیر دارند</p>
+                    </div>
+
+                    <span class="tag alert-tag">۴ مورد جدید</span>
+                </div>
+
+                <div class="alert-item">
+                    <span class="alert-icon warning">
+                        <i class="fa-solid fa-user-clock"></i>
+                    </span>
+                    <div class="alert-content">
+                        <strong>غیبت متوالی دانش‌آموزان</strong>
+                        <p>۳ دانش‌آموز نیازمند پیگیری هستند.</p>
+                    </div>
+                    <span class="alert-level">مهم</span>
+                </div>
+
+                <div class="alert-item">
+                    <span class="alert-icon danger">
+                        <i class="fa-solid fa-file-circle-exclamation"></i>
+                    </span>
+                    <div class="alert-content">
+                        <strong>نمرات ثبت‌نشده</strong>
+                        <p>۲ کلاس هنوز نمرات خود را تکمیل نکرده‌اند.</p>
+                    </div>
+                    <span class="alert-level">مهم</span>
+                </div>
+
+                <div class="alert-item">
+                    <span class="alert-icon info">
+                        <i class="fa-solid fa-calendar-xmark"></i>
+                    </span>
+                    <div class="alert-content">
+                        <strong>برنامه امتحانات</strong>
+                        <p>برنامه امتحانات پایه نهم نیازمند تأیید است.</p>
+                    </div>
+                    <span class="alert-level">عادی</span>
+                </div>
+
+                <div class="alert-item">
+                    <span class="alert-icon success">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </span>
+                    <div class="alert-content">
+                        <strong>درخواست‌های بررسی‌نشده</strong>
+                        <p>۴ درخواست از طرف اولیا دریافت شده است.</p>
+                    </div>
+                    <span class="alert-level">عادی</span>
+                </div>
+
+            </article>
+
+            <!-- Quick actions -->
+            <article class="panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>دسترسی سریع</h2>
+                        <p>عملیات پرکاربرد مدیریت</p>
+                    </div>
+                </div>
+
+                <div class="admin-quick-grid">
+
+                    <a href="#add-student-modal" class="admin-quick-item">
+                        <span><i class="fa-solid fa-user-plus"></i></span>
+                        <strong>ثبت دانش‌آموز</strong>
+                    </a>
+                    <a href="#add-teacher-modal" class="admin-quick-item">
+                        <span><i class="fa-solid fa-person-chalkboard"></i></span>
+                        <strong>افزودن معلم</strong>
+                    </a>
+                    <a href="#add-class-modal" class="admin-quick-item">
+                        <span><i class="fa-solid fa-chalkboard"></i></span>
+                        <strong>ایجاد کلاس</strong>
+                    </a>
+                    <a href="#add-announcement-modal" class="admin-quick-item">
+                        <span><i class="fa-solid fa-bullhorn"></i></span>
+                        <strong>ثبت اطلاعیه</strong>
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- Performance -->
+            <article class="panel" id="performance">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>عملکرد پایه‌ها</h2>
+                        <p>مقایسه میانگین پیشرفت تحصیلی</p>
+                    </div>
+                    <span class="tag">نمونه</span>
+                </div>
+
+                <div class="metric">
+                    <div class="metric-heading">
+                        <span>پایه هفتم</span>
+                        <strong>۹۱٪</strong>
+                    </div>
+                    <div class="mini-track">
+                        <i style="width:91%"></i>
+                    </div>
+                </div>
+
+                <div class="metric">
+                    <div class="metric-heading">
+                        <span>پایه هشتم</span>
+                        <strong>۸۵٪</strong>
+                    </div>
+                    <div class="mini-track">
+                        <i style="width:85%"></i>
+                    </div>
+                </div>
+
+                <div class="metric">
+                    <div class="metric-heading">
+                        <span>پایه نهم</span>
+                        <strong>۸۸٪</strong>
+                    </div>
+                    <div class="mini-track">
+                        <i style="width:88%"></i>
+                    </div>
+                </div>
+
+                <div class="performance-note">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    پایه هشتم نیازمند بررسی بیشتر روند پیشرفت است.
+                </div>
+
+            </article>
+
+            <!-- Attendance -->
+            <article class="panel" id="attendance">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>وضعیت حضور و غیاب</h2>
+                        <p>خلاصه ثبت حضور امروز</p>
+                    </div>
+                    <span class="tag">امروز</span>
+                </div>
+
+                <div class="attendance-summary">
+                    <div class="attendance-circle">
+                        <div>
+                            <strong>۹۶٪</strong>
+                            <small>حضور</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="legend">
+                    <span>
+                        <i class="dot present"></i>
+                        حاضر
+                        <b>۸۰۶ نفر</b>
+                    </span>
+
+                    <span>
+                        <i class="dot absent"></i>
+                        غایب
+                        <b>۳۴ نفر</b>
+                    </span>
+                </div>
+
+            </article>
+
+            <!-- Calendar -->
+            <article class="panel" id="calendar">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>تقویم مدرسه</h2>
+                        <p>رویدادهای پیش رو</p>
+                    </div>
+                    <i class="fa-regular fa-calendar-days panel-heading-icon"></i>
+                </div>
+
+                <div class="calendar-event">
+                    <div class="event-date">
+                        <strong>۱۲</strong>
+                        <small>آذر</small>
+                    </div>
+                    <div>
+                        <strong>جلسه شورای آموزشی</strong>
+                        <small>ساعت ۱۰:۰۰ · سالن جلسات</small>
+                    </div>
+                </div>
+
+                <div class="calendar-event">
+                    <div class="event-date">
+                        <strong>۱۵</strong>
+                        <small>آذر</small>
+                    </div>
+                    <div>
+                        <strong>آغاز امتحانات میان‌ترم</strong>
+                        <small>تمام پایه‌ها</small>
+                    </div>
+                </div>
+
+                <div class="calendar-event">
+                    <div class="event-date">
+                        <strong>۱۸</strong>
+                        <small>آذر</small>
+                    </div>
+                    <div>
+                        <strong>جلسه اولیا و مربیان</strong>
+                        <small>ساعت ۱۶:۰۰</small>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Announcements -->
+            <article class="panel" id="announcements">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>اطلاعیه‌های اخیر</h2>
+                        <p>آخرین پیام‌های مدرسه</p>
+                    </div>
+                    <i class="fa-solid fa-bullhorn panel-heading-icon"></i>
+                </div>
+
+                <div class="list-row">
+                    <span class="list-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </span>
+                    <div>
+                        <strong>جلسه شورای آموزشی</strong>
+                        <small>ویژه اعضای کادر آموزشی</small>
+                    </div>
+                </div>
+
+                <div class="list-row">
+                    <span class="list-icon">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </span>
+                    <div>
+                        <strong>برنامه امتحانات</strong>
+                        <small>اطلاع‌رسانی به دانش‌آموزان</small>
+                    </div>
+                </div>
+
+                <div class="list-row">
+                    <span class="list-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </span>
+                    <div>
+                        <strong>تغییر برنامه هفتگی</strong>
+                        <small>به‌روزرسانی برنامه کلاس‌ها</small>
+                    </div>
+                </div>
+
+            </article>
+
+        </section>
+
+        <footer class="footer">
+            دانش‌نوین · سامانه مدیریت و آموزش
+            <span>طراحی شده برای مدیریت هوشمند مدرسه</span>
+        </footer>
+
+    </main>
+</div>
+
+<!--*************************************modals*************************************************-->>
+<!-- Add Student Modal -->
+<div class="modal-overlay" id="add-student-modal">
+
+    <div class="modal-box">
+
+        <div class="modal-header">
+            <div>
+                <span class="modal-eyebrow">STUDENT MANAGEMENT</span>
+                <h2>ثبت دانش‌آموز جدید</h2>
+                <p>اطلاعات دانش‌آموز را برای ایجاد پرونده وارد کنید.</p>
+            </div>
+
+            <a href="#overview" class="modal-close" aria-label="بستن">
+                <i class="fa-solid fa-xmark"></i>
+            </a>
+        </div>
+
+        <form class="modal-form">
+
+            <!-- Personal Info -->
+            <div class="modal-section-title">
+                <i class="fa-solid fa-user"></i>
+                اطلاعات فردی
+            </div>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label for="student-firstname">نام <span>*</span></label>
+                    <input type="text" id="student-firstname"
+                           placeholder="نام دانش‌آموز" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="student-lastname">نام خانوادگی <span>*</span></label>
+                    <input type="text" id="student-lastname"
+                           placeholder="نام خانوادگی" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="student-nationalcode">کد ملی <span>*</span></label>
+                    <input type="text" id="student-nationalcode"
+                           placeholder="کد ملی ۱۰ رقمی" maxlength="10" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="student-birthdate">تاریخ تولد</label>
+                    <input type="text" id="student-birthdate"
+                           placeholder="مثلاً ۱۳۹۲/۰۵/۲۰">
+                </div>
+
+                <div class="modal-field">
+                    <label for="student-gender">جنسیت <span>*</span></label>
+                    <select id="student-gender" required>
+                        <option value="">انتخاب کنید</option>
+                        <option value="female">دختر</option>
+                        <option value="male">پسر</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="student-phone">شماره تماس</label>
+                    <input type="tel" id="student-phone"
+                           placeholder="شماره تماس دانش‌آموز">
+                </div>
+
+            </div>
+
+            <!-- Academic Info -->
+            <div class="modal-section-title">
+                <i class="fa-solid fa-graduation-cap"></i>
+                اطلاعات تحصیلی
+            </div>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label for="student-grade">پایه تحصیلی <span>*</span></label>
+                    <select id="student-grade" required>
+                        <option value="">انتخاب پایه</option>
+                        <option>هفتم</option>
+                        <option>هشتم</option>
+                        <option>نهم</option>
+                        <option>دهم</option>
+                        <option>یازدهم</option>
+                        <option>دوازدهم</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="student-class">کلاس <span>*</span></label>
+                    <select id="student-class" required>
+                        <option value="">انتخاب کلاس</option>
+                        <option>الف</option>
+                        <option>ب</option>
+                        <option>ج</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Parent Info -->
+            <div class="modal-section-title">
+                <i class="fa-solid fa-people-roof"></i>
+                اطلاعات والدین
+            </div>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label for="parent-name">نام سرپرست <span>*</span></label>
+                    <input type="text" id="parent-name"
+                           placeholder="نام و نام خانوادگی" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="parent-relation">نسبت با دانش‌آموز</label>
+                    <select id="parent-relation">
+                        <option value="">انتخاب کنید</option>
+                        <option>پدر</option>
+                        <option>مادر</option>
+                        <option>قیم</option>
+                        <option>سایر</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="parent-phone">شماره تماس سرپرست <span>*</span></label>
+                    <input type="tel" id="parent-phone"
+                           placeholder="09xxxxxxxxx" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="parent-job">شغل سرپرست</label>
+                    <input type="text" id="parent-job"
+                           placeholder="شغل سرپرست">
+                </div>
+
+            </div>
+
+            <div class="modal-actions">
+                <button type="reset" class="modal-cancel">
+                    پاک کردن فرم
+                </button>
+
+                <button type="submit" class="modal-submit">
+                    <i class="fa-solid fa-user-check"></i>
+                    ثبت دانش‌آموز
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+</div>
+
+<!-- Add Teacher Modal -->
+<div class="modal-overlay" id="add-teacher-modal">
+
+    <div class="modal-box">
+
+        <div class="modal-header">
+            <div>
+                <span class="modal-eyebrow">TEACHER MANAGEMENT</span>
+                <h2>افزودن معلم جدید</h2>
+                <p>اطلاعات معلم را برای ایجاد پرونده آموزشی وارد کنید.</p>
+            </div>
+
+            <a href="#overview" class="modal-close" aria-label="بستن">
+                <i class="fa-solid fa-xmark"></i>
+            </a>
+        </div>
+
+        <form class="modal-form">
+
+            <!-- Personal Information -->
+            <div class="modal-section-title">
+                <i class="fa-solid fa-user"></i>
+                اطلاعات فردی
+            </div>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label for="teacher-firstname">نام <span>*</span></label>
+                    <input type="text" id="teacher-firstname"
+                           placeholder="نام معلم" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-lastname">نام خانوادگی <span>*</span></label>
+                    <input type="text" id="teacher-lastname"
+                           placeholder="نام خانوادگی" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-nationalcode">کد ملی <span>*</span></label>
+                    <input type="text" id="teacher-nationalcode"
+                           placeholder="کد ملی ۱۰ رقمی" maxlength="10" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-gender">جنسیت</label>
+                    <select id="teacher-gender">
+                        <option value="">انتخاب کنید</option>
+                        <option>زن</option>
+                        <option>مرد</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-phone">شماره تماس <span>*</span></label>
+                    <input type="tel" id="teacher-phone"
+                           placeholder="09xxxxxxxxx" required>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-email">ایمیل</label>
+                    <input type="email" id="teacher-email"
+                           placeholder="example@email.com">
+                </div>
+
+            </div>
+
+            <!-- Professional Information -->
+            <div class="modal-section-title">
+                <i class="fa-solid fa-briefcase"></i>
+                اطلاعات شغلی
+            </div>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label for="teacher-subject">تخصص و رشته تدریس <span>*</span></label>
+                    <select id="teacher-subject" required>
+                        <option value="">انتخاب تخصص</option>
+                        <option>ریاضی</option>
+                        <option>علوم تجربی</option>
+                        <option>فیزیک</option>
+                        <option>شیمی</option>
+                        <option>زیست‌شناسی</option>
+                        <option>ادبیات فارسی</option>
+                        <option>زبان انگلیسی</option>
+                        <option>عربی</option>
+                        <option>مطالعات اجتماعی</option>
+                        <option>دین و زندگی</option>
+                        <option>هنر</option>
+                        <option>ورزش</option>
+                        <option>کامپیوتر</option>
+                        <option>سایر</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-degree">مدرک تحصیلی</label>
+                    <select id="teacher-degree">
+                        <option value="">انتخاب مدرک</option>
+                        <option>کاردانی</option>
+                        <option>کارشناسی</option>
+                        <option>کارشناسی ارشد</option>
+                        <option>دکتری</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-experience">سابقه تدریس</label>
+                    <select id="teacher-experience">
+                        <option value="">انتخاب سابقه</option>
+                        <option>کمتر از ۲ سال</option>
+                        <option>۲ تا ۵ سال</option>
+                        <option>۵ تا ۱۰ سال</option>
+                        <option>بیشتر از ۱۰ سال</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-contract">نوع همکاری</label>
+                    <select id="teacher-contract">
+                        <option value="">انتخاب نوع همکاری</option>
+                        <option>تمام‌وقت</option>
+                        <option>پاره‌وقت</option>
+                        <option>حق‌التدریس</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-grade">پایه‌های تدریس</label>
+                    <select id="teacher-grade">
+                        <option value="">انتخاب پایه</option>
+                        <option>هفتم</option>
+                        <option>هشتم</option>
+                        <option>نهم</option>
+                        <option>دهم</option>
+                        <option>یازدهم</option>
+                        <option>دوازدهم</option>
+                        <option>تمام پایه‌ها</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-status">وضعیت همکاری</label>
+                    <select id="teacher-status">
+                        <option value="active">فعال</option>
+                        <option value="inactive">غیرفعال</option>
+                        <option value="pending">در انتظار تأیید</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Address -->
+            <div class="modal-section-title">
+                <i class="fa-solid fa-location-dot"></i>
+                اطلاعات تکمیلی
+            </div>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label for="teacher-code">کد پرسنلی</label>
+                    <input type="text" id="teacher-code"
+                           placeholder="کد پرسنلی معلم">
+                </div>
+
+                <div class="modal-field">
+                    <label for="teacher-start-date">تاریخ شروع همکاری</label>
+                    <input type="text" id="teacher-start-date"
+                           placeholder="مثلاً ۱۴۰۵/۰۷/۰۱">
+                </div>
+
+                <div class="modal-field full-width">
+                    <label for="teacher-address">نشانی محل سکونت</label>
+                    <textarea id="teacher-address" rows="3"
+                              placeholder="نشانی کامل"></textarea>
+                </div>
+
+            </div>
+
+            <!-- Actions -->
+            <div class="modal-actions">
+
+                <button type="reset" class="modal-cancel">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    پاک کردن فرم
+                </button>
+
+                <button type="submit" class="modal-submit">
+                    <i class="fa-solid fa-user-plus"></i>
+                    ثبت اطلاعات معلم
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+</div>
+<div class="modal-overlay" id="add-class-modal">
+    <div class="modal-box">
+
+        <div class="modal-header">
+            <div>
+                <span class="modal-eyebrow">مدیریت کلاس‌ها</span>
+                <h2>ایجاد کلاس جدید</h2>
+                <p>اطلاعات کلاس جدید را وارد کنید.</p>
+            </div>
+
+            <a href="#overview" class="modal-close">
+                <i class="fa-solid fa-xmark"></i>
+            </a>
+        </div>
+
+        <form>
+
+            <h3 class="modal-section-title">
+                <i class="fa-solid fa-school"></i>
+                اطلاعات آموزشی
+            </h3>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label>نام کلاس</label>
+                    <input type="text" placeholder="مثلاً دهم تجربی الف">
+                </div>
+
+                <div class="modal-field">
+                    <label>مقطع تحصیلی</label>
+                    <select>
+                        <option value="">انتخاب مقطع</option>
+                        <option>ابتدایی</option>
+                        <option>متوسطه اول</option>
+                        <option>متوسطه دوم</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label>پایه تحصیلی</label>
+                    <select>
+                        <option value="">انتخاب پایه</option>
+                        <option>اول</option>
+                        <option>دوم</option>
+                        <option>سوم</option>
+                        <option>چهارم</option>
+                        <option>پنجم</option>
+                        <option>ششم</option>
+                        <option>هفتم</option>
+                        <option>هشتم</option>
+                        <option>نهم</option>
+                        <option>دهم</option>
+                        <option>یازدهم</option>
+                        <option>دوازدهم</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label>رشته تحصیلی</label>
+                    <select>
+                        <option value="">انتخاب رشته</option>
+                        <option>ریاضی فیزیک</option>
+                        <option>علوم تجربی</option>
+                        <option>علوم انسانی</option>
+                        <option>فنی و حرفه‌ای</option>
+                        <option>کاردانش</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label>سال تحصیلی</label>
+                    <select>
+                        <option value="">انتخاب سال تحصیلی</option>
+                        <option>۱۴۰۵ - ۱۴۰۶</option>
+                        <option>۱۴۰۶ - ۱۴۰۷</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label>شیفت آموزشی</label>
+                    <select>
+                        <option value="">انتخاب شیفت</option>
+                        <option>صبح</option>
+                        <option>عصر</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <h3 class="modal-section-title">
+                <i class="fa-solid fa-users"></i>
+                ظرفیت و مسئولیت کلاس
+            </h3>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label>ظرفیت کلاس</label>
+                    <input type="number" min="1" placeholder="مثلاً ۳۰ نفر">
+                </div>
+
+                <div class="modal-field">
+                    <label>شماره اتاق</label>
+                    <input type="text" placeholder="مثلاً ۱۰۱">
+                </div>
+
+                <div class="modal-field">
+                    <label>معلم راهنما</label>
+                    <select>
+                        <option value="">انتخاب معلم</option>
+                        <option>معلم اول</option>
+                        <option>معلم دوم</option>
+                        <option>معلم سوم</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label>وضعیت کلاس</label>
+                    <select>
+                        <option>فعال</option>
+                        <option>غیرفعال</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="modal-actions">
+                <button type="reset" class="modal-cancel">
+                    پاک کردن فرم
+                </button>
+
+                <button type="submit" class="modal-submit">
+                    ایجاد کلاس
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+<div class="modal-overlay" id="add-announcement-modal">
+    <div class="modal-box">
+
+        <div class="modal-header">
+            <div>
+                <span class="modal-eyebrow">ارتباطات مدرسه</span>
+                <h2>ثبت اطلاعیه جدید</h2>
+                <p>اطلاعیه موردنظر را برای مخاطبان مدرسه ثبت کنید.</p>
+            </div>
+
+            <a href="#overview" class="modal-close">
+                <i class="fa-solid fa-xmark"></i>
+            </a>
+        </div>
+
+        <form>
+
+            <h3 class="modal-section-title">
+                <i class="fa-solid fa-file-lines"></i>
+                محتوای اطلاعیه
+            </h3>
+
+            <div class="modal-form-grid">
+
+                <div class="modal-field">
+                    <label>عنوان اطلاعیه</label>
+                    <input type="text" placeholder="عنوان اطلاعیه را وارد کنید">
+                </div>
+
+                <div class="modal-field">
+                    <label>دسته‌بندی</label>
+                    <select>
+                        <option value="">انتخاب دسته‌بندی</option>
+                        <option>آموزشی</option>
+                        <option>اداری</option>
+                        <option>مالی</option>
+                        <option>فوق برنامه</option>
+                        <option>مناسبت‌ها</option>
+                        <option>سایر</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label>مخاطبان</label>
+                    <select>
+                        <option value="">انتخاب مخاطبان</option>
+                        <option>تمام کاربران</option>
+                        <option>دانش‌آموزان</option>
+                        <option>والدین</option>
+                        <option>معلمان</option>
+                        <option>کارکنان مدرسه</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label>اولویت اطلاعیه</label>
+                    <select>
+                        <option>عادی</option>
+                        <option>مهم</option>
+                        <option>فوری</option>
+                    </select>
+                </div>
+
+                <div class="modal-field">
+                    <label>تاریخ انتشار</label>
+                    <input type="date">
+                </div>
+
+                <div class="modal-field">
+                    <label>تاریخ انقضا</label>
+                    <input type="date">
+                </div>
+
+            </div>
+
+            <h3 class="modal-section-title">
+                <i class="fa-solid fa-pen-to-square"></i>
+                متن اطلاعیه
+            </h3>
+
+            <div class="modal-field">
+                <label>توضیحات و متن اطلاعیه</label>
+                <textarea rows="5" placeholder="متن اطلاعیه را اینجا بنویسید..."></textarea>
+            </div>
+
+            <div class="modal-field">
+                <label>پیوست فایل (اختیاری)</label>
+                <input type="file">
+            </div>
+
+            <div class="modal-actions">
+                <button type="reset" class="modal-cancel">
+                    پاک کردن فرم
+                </button>
+
+                <button type="submit" class="modal-submit">
+                    ثبت اطلاعیه
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
