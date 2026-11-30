@@ -4,47 +4,315 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="داشبورد آموزشی معلم در دانش‌نوین">
-  <title>داشبورد معلم | دانش‌نوین</title>
+  <title>پنل معلمان | دانش‌نوین</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="src/dashboard.css">
+  <link rel="stylesheet" href="../src/output.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
-<body>
+<body class="teacher-dashboard">
   <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">د</span><span><strong>دانش‌نوین</strong><small>سامانه آموزشی مدرسه</small></span></a>
-    <div class="top-actions"><span class="today">پنل آموزشی</span><div class="avatar">ع</div></div>
+    <a class="brand" href="../index.html"><span class="brand-mark">د</span><span><strong>دانش‌نوین</strong><small>سامانه آموزشی مدرسه</small></span></a>
+    <div class="top-actions"><span class="today">پنل آموزشی</span><div class="avatar" aria-label="حساب کاربری معلم">ع</div></div>
   </header>
   <div class="app-shell">
     <aside class="sidebar">
-      <div class="profile"><div class="profile-avatar">ع</div><strong>معلم</strong><span>به پنل آموزشی خوش آمدید</span></div>
-      <nav class="nav">
-        <a class="active" href="#overview">▦ <span>نمای کلی</span></a>
-        <a href="#classes">▤ <span>کلاس‌های من</span></a>
-        <a href="#students">♙ <span>دانش‌آموزان</span></a>
-        <a href="#attendance">◷ <span>ثبت حضور و غیاب</span></a>
-        <a href="#grades">✎ <span>ثبت نمرات</span></a>
-        <a href="#homework">▧ <span>تکالیف</span></a>
-        <a href="#schedule">▦ <span>برنامه هفتگی</span></a>
-      </nav>
+      <div class="profile"><div class="profile-avatar">ع</div><strong>سرکار خانم فاطمه علیزاده <br>دبیر ریاضیات</strong><span>به پنل آموزشی خوش آمدید</span></div>
+    
+    
+   <nav class="nav" aria-label="منوی پنل معلمان">
+
+    <a class="active" href="#overview">
+        <i class="fa-solid fa-chart-pie"></i>
+        <span>نمای کلی</span>
+    </a>
+
+    <a href="#classes">
+        <i class="fa-solid fa-chalkboard"></i>
+        <span>کلاس‌های من</span>
+    </a>
+
+    <a href="#students">
+        <i class="fa-solid fa-user-graduate"></i>
+        <span>دانش‌آموزان</span>
+    </a>
+
+    <a href="#attendance">
+        <i class="fa-solid fa-clipboard-user"></i>
+        <span>ثبت حضور و غیاب</span>
+    </a>
+
+    <a href="#grades">
+        <i class="fa-solid fa-file-pen"></i>
+        <span>ثبت نمرات</span>
+    </a>
+
+    <a href="#homework">
+        <i class="fa-solid fa-book-open"></i>
+        <span>تکالیف</span>
+    </a>
+
+    <a href="#schedule">
+        <i class="fa-solid fa-calendar-days"></i>
+        <span>برنامه هفتگی</span>
+    </a>
+
+</nav>   
       <div class="sidebar-note"><strong>دانش‌نوین</strong><p>همراه شما در مسیر آموزش</p></div>
     </aside>
     <main class="main" id="overview">
-      <div class="page-heading"><div><p class="eyebrow">فضای کاری معلم</p><h1>داشبورد معلم</h1><p class="muted">برنامه کلاس‌ها و فعالیت‌های آموزشی شما</p></div><button class="button">＋ ثبت تکلیف</button></div>
-      <section class="stats">
-        <article class="stat-card"><span class="stat-icon cyan">▤</span><div><span>کلاس‌های من</span><strong>۴</strong><small>در این نیم‌سال</small></div></article>
-        <article class="stat-card"><span class="stat-icon teal">♙</span><div><span>دانش‌آموزان</span><strong>۱۲۴</strong><small>در همه کلاس‌ها</small></div></article>
-        <article class="stat-card"><span class="stat-icon blue">▧</span><div><span>تکالیف فعال</span><strong>۳</strong><small>در انتظار بررسی</small></div></article>
-        <article class="stat-card"><span class="stat-icon mint">✎</span><div><span>نمرات ثبت‌شده</span><strong>۸۶٪</strong><small>از ارزیابی‌های دوره</small></div></article>
+      <div class="page-heading"><div><p class="eyebrow">فضای کاری معلم</p><h1>خوش آمدید خانم علیزاده!</h1><p class="muted">برنامه کلاس‌ها و فعالیت‌های آموزشی شما</p></div><button class="button" type="button">＋ ثبت تکلیف</button></div>
+      <section class="stats" aria-label="خلاصه عملکرد">
+<article class="stat-card">
+    <span class="stat-icon cyan">
+        <i class="fa-solid fa-chalkboard"></i>
+    </span>
+    <div>
+        <span>کلاس‌های من</span>
+        <strong>۴</strong>
+        <small>در این نیم‌سال</small>
+    </div>
+</article>
+
+<article class="stat-card">
+    <span class="stat-icon teal">
+        <i class="fa-solid fa-user-graduate"></i>
+    </span>
+    <div>
+        <span>دانش‌آموزان</span>
+        <strong>۱۲۴</strong>
+        <small>در همه کلاس‌ها</small>
+    </div>
+</article>
+
+<article class="stat-card">
+    <span class="stat-icon blue">
+        <i class="fa-solid fa-book-open"></i>
+    </span>
+    <div>
+        <span>تکالیف فعال</span>
+        <strong>۳</strong>
+        <small>در انتظار بررسی</small>
+    </div>
+</article>
+
+<article class="stat-card">
+    <span class="stat-icon mint">
+        <i class="fa-solid fa-file-circle-check"></i>
+    </span>
+    <div>
+        <span>نمرات ثبت‌شده</span>
+        <strong>۸۶٪</strong>
+        <small>از ارزیابی‌های دوره</small>
+    </div>
+</article>
       </section>
       <section class="content-grid">
-        <article class="panel wide" id="schedule"><div class="panel-heading"><div><h2>برنامه امروز</h2><p>جلسه‌های آموزشی پیش رو</p></div><span class="tag">برنامه روزانه</span></div><div class="schedule-row"><time>۰۸:۰۰</time><div><strong>ریاضی · پایه هشتم</strong><small>کلاس ۸۰۱ · طبقه دوم</small></div><span class="status">برگزار شده</span></div><div class="schedule-row"><time>۱۰:۰۰</time><div><strong>ریاضی · پایه نهم</strong><small>کلاس ۹۰۲ · طبقه اول</small></div><span class="status upcoming">پیش رو</span></div><div class="schedule-row"><time>۱۲:۰۰</time><div><strong>رفع اشکال · پایه هشتم</strong><small>کلاس ۸۰۲ · طبقه دوم</small></div><span class="status upcoming">پیش رو</span></div></article>
-        <article class="panel" id="attendance"><div class="panel-heading"><div><h2>حضور و غیاب</h2><p>وضعیت ثبت امروز</p></div></div><div class="attendance-number">۹۲٪</div><p class="muted center">از حضور دانش‌آموزان کلاس‌ها ثبت شده است</p><div class="attendance-bar"><span style="width:92%"></span></div><div class="notice"><strong>اقدام لازم</strong><p>حضور و غیاب کلاس‌های باقی‌مانده را تکمیل کنید.</p></div></article>
-        <article class="panel" id="classes"><div class="panel-heading"><div><h2>کلاس‌های من</h2><p>دسترسی به فهرست کلاس‌ها</p></div></div><div class="list-row"><span class="list-icon">۸</span><div><strong>ریاضی هشتم</strong><small>۳۲ دانش‌آموز</small></div></div><div class="list-row"><span class="list-icon">۹</span><div><strong>ریاضی نهم</strong><small>۳۰ دانش‌آموز</small></div></div><div class="list-row"><span class="list-icon">۷</span><div><strong>تقویتی هفتم</strong><small>۲۸ دانش‌آموز</small></div></div><div class="list-row"><span class="list-icon">۸</span><div><strong>تقویتی هشتم</strong><small>۳۴ دانش‌آموز</small></div></div></article>
-        <article class="panel" id="homework"><div class="panel-heading"><div><h2>کارهای آموزشی</h2><p>میانبر ابزارهای معلم</p></div></div><div class="quick-links"><a href="#attendance">ثبت حضور و غیاب <b>←</b></a><a href="#grades">ثبت و ویرایش نمرات <b>←</b></a><a href="#homework">تعریف تکلیف جدید <b>←</b></a><a href="#students">مشاهده فهرست دانش‌آموزان <b>←</b></a></div></article>
-        <article class="panel" id="grades"><div class="panel-heading"><div><h2>یادآوری‌ها</h2><p>موارد نیازمند پیگیری</p></div></div><div class="list-row"><span class="list-icon">✎</span><div><strong>تکمیل نمرات میان‌ترم</strong><small>کلاس ریاضی نهم</small></div></div><div class="list-row"><span class="list-icon">▧</span><div><strong>بررسی تکالیف</strong><small>۱۲ تکلیف ارسال‌شده</small></div></div><div class="list-row"><span class="list-icon">◷</span><div><strong>ثبت حضور کلاس</strong><small>یک کلاس باقی مانده</small></div></div></article>
-        <article class="panel" id="students"><div class="panel-heading"><div><h2>نکته آموزشی</h2></div></div><div class="notice"><strong>پیگیری مستمر</strong><p>بازخورد منظم به دانش‌آموزان کمک می‌کند روند یادگیری خود را بهتر دنبال کنند.</p></div></article>
-      </section>
+<!-- برنامه امروز -->
+<article class="panel wide" id="schedule">
+    <div class="panel-heading">
+        <div>
+            <h2>برنامه امروز</h2>
+            <p>جلسه‌های آموزشی پیش رو</p>
+        </div>
+        <span class="tag">
+            <i class="fa-solid fa-calendar-day"></i>
+            برنامه روزانه
+        </span>
+    </div>
+
+    <div class="schedule-row">
+        <time>۰۸:۰۰</time>
+        <div>
+            <strong>ریاضی · پایه هشتم</strong>
+            <small>کلاس ۸۰۱ · طبقه دوم</small>
+        </div>
+        <span class="status">
+            <i class="fa-solid fa-circle-check"></i>
+            برگزار شده
+        </span>
+    </div>
+
+    <div class="schedule-row">
+        <time>۱۰:۰۰</time>
+        <div>
+            <strong>ریاضی · پایه نهم</strong>
+            <small>کلاس ۹۰۲ · طبقه اول</small>
+        </div>
+        <span class="status upcoming">
+            <i class="fa-regular fa-clock"></i>
+            پیش رو
+        </span>
+    </div>
+
+    <div class="schedule-row">
+        <time>۱۲:۰۰</time>
+        <div>
+            <strong>رفع اشکال · پایه هشتم</strong>
+            <small>کلاس ۸۰۲ · طبقه دوم</small>
+        </div>
+        <span class="status upcoming">
+            <i class="fa-regular fa-clock"></i>
+            پیش رو
+        </span>
+    </div>
+</article>
+
+<!-- حضور و غیاب -->
+<article class="panel" id="attendance">
+    <div class="panel-heading">
+        <div>
+            <h2>حضور و غیاب</h2>
+            <p>وضعیت ثبت امروز</p>
+        </div>
+        <i class="fa-solid fa-clipboard-check panel-icon"></i>
+    </div>
+
+    <div class="attendance-number">۹۲٪</div>
+    <p class="muted center">از حضور دانش‌آموزان کلاس‌ها ثبت شده است</p>
+
+    <div class="attendance-bar">
+        <span style="width:92%"></span>
+    </div>
+
+    <div class="notice">
+        <strong>
+            <i class="fa-solid fa-circle-exclamation"></i>
+            اقدام لازم
+        </strong>
+        <p>حضور و غیاب کلاس‌های باقی‌مانده را تکمیل کنید.</p>
+    </div>
+</article>
+
+<!-- کلاس‌های من -->
+<article class="panel" id="classes">
+    <div class="panel-heading">
+        <div>
+            <h2>کلاس‌های من</h2>
+            <p>دسترسی به فهرست کلاس‌ها</p>
+        </div>
+        <i class="fa-solid fa-chalkboard-user panel-icon"></i>
+    </div>
+
+    <div class="list-row">
+        <span class="list-icon"><i class="fa-solid fa-book"></i></span>
+        <div>
+            <strong>ریاضی هشتم</strong>
+            <small>۳۲ دانش‌آموز</small>
+        </div>
+    </div>
+
+    <div class="list-row">
+        <span class="list-icon"><i class="fa-solid fa-book"></i></span>
+        <div>
+            <strong>ریاضی نهم</strong>
+            <small>۳۰ دانش‌آموز</small>
+        </div>
+    </div>
+
+    <div class="list-row">
+        <span class="list-icon"><i class="fa-solid fa-book"></i></span>
+        <div>
+            <strong>تقویتی هفتم</strong>
+            <small>۲۸ دانش‌آموز</small>
+        </div>
+    </div>
+
+    <div class="list-row">
+        <span class="list-icon"><i class="fa-solid fa-book"></i></span>
+        <div>
+            <strong>تقویتی هشتم</strong>
+            <small>۳۴ دانش‌آموز</small>
+        </div>
+    </div>
+</article>
+
+<!-- کارهای آموزشی -->
+<article class="panel" id="homework">
+    <div class="panel-heading">
+        <div>
+            <h2>کارهای آموزشی</h2>
+            <p>میانبر ابزارهای معلم</p>
+        </div>
+        <i class="fa-solid fa-bolt panel-icon"></i>
+    </div>
+
+    <div class="quick-links">
+        <a href="#attendance">
+            <span><i class="fa-solid fa-clipboard-user"></i> ثبت حضور و غیاب</span>
+            <b>←</b>
+        </a>
+
+        <a href="#grades">
+            <span><i class="fa-solid fa-file-pen"></i> ثبت و ویرایش نمرات</span>
+            <b>←</b>
+        </a>
+
+        <a href="#homework">
+            <span><i class="fa-solid fa-book-open"></i> تعریف تکلیف جدید</span>
+            <b>←</b>
+        </a>
+
+        <a href="#students">
+            <span><i class="fa-solid fa-users"></i> مشاهده فهرست دانش‌آموزان</span>
+            <b>←</b>
+        </a>
+    </div>
+</article>
+
+<!-- یادآوری‌ها -->
+<article class="panel" id="grades">
+    <div class="panel-heading">
+        <div>
+            <h2>یادآوری‌ها</h2>
+            <p>موارد نیازمند پیگیری</p>
+        </div>
+        <i class="fa-solid fa-bell panel-icon"></i>
+    </div>
+
+    <div class="list-row">
+        <span class="list-icon"><i class="fa-solid fa-file-pen"></i></span>
+        <div>
+            <strong>تکمیل نمرات میان‌ترم</strong>
+            <small>کلاس ریاضی نهم</small>
+        </div>
+    </div>
+
+    <div class="list-row">
+        <span class="list-icon"><i class="fa-solid fa-book-open"></i></span>
+        <div>
+            <strong>بررسی تکالیف</strong>
+            <small>۱۲ تکلیف ارسال‌شده</small>
+        </div>
+    </div>
+
+    <div class="list-row">
+        <span class="list-icon"><i class="fa-solid fa-clipboard-check"></i></span>
+        <div>
+            <strong>ثبت حضور کلاس</strong>
+            <small>یک کلاس باقی مانده</small>
+        </div>
+    </div>
+</article>
+
+<!-- نکته آموزشی -->
+<article class="panel" id="students">
+    <div class="panel-heading">
+        <div>
+            <h2>نکته آموزشی</h2>
+        </div>
+        <i class="fa-solid fa-lightbulb panel-icon"></i>
+    </div>
+
+    <div class="notice">
+        <strong>پیگیری مستمر</strong>
+        <p>
+            بازخورد منظم به دانش‌آموزان کمک می‌کند روند یادگیری
+            خود را بهتر دنبال کنند.
+        </p>
+    </div>
+</article>      </section>
       <footer class="footer">دانش‌نوین · سامانه مدیریت و آموزش</footer>
     </main>
   </div>
