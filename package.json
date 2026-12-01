@@ -1,12 +1,12 @@
 {
-  "name": "wdgroup17-daneshnovin-parent-panel",
-  "version": "2.0.0",
-  "description": "پنل اختصاصی اولیا - سامانه یکپارچه مدیریت مدرسه دانش نوین (تم Teal Harmony)",
+  "name": "daneshnovin-school-portal",
+  "version": "1.0.0",
+  "private": true,
   "scripts": {
-    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
-    "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify"
+    "build": "tailwindcss -c ./tailwind.config.js -i ./src/input.css -o ./src/output.css --minify",
+    "watch": "tailwindcss -c ./tailwind.config.js -i ./src/input.css -o ./src/output.css --watch"
   },
   "devDependencies": {
-    "tailwindcss": "^3.4.14"
+    "tailwindcss": "3.4.19"
   }
 }
