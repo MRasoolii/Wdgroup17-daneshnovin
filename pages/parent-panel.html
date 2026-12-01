@@ -1,4 +1,795 @@
 <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="پنل اولیا سامانه آموزشی دانش‌نوین">
+
+    <title>پنل اولیا | دانش‌نوین</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../src/output.css">
+    <link rel="stylesheet" href="../src/student.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="teacher-dashboard admin-dashboard student-dashboard">
+
+    <!-- Topbar -->
+    <header class="topbar">
+
+        <div class="brand">
+            <div class="brand-mark">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+                <h2>دانش‌نوین</h2>
+                <span>سامانه هوشمند آموزشی</span>
+            </div>
+        </div>
+
+        <div class="top-actions">
+
+            <div class="today">
+                <i class="fa-regular fa-calendar"></i>
+                پنل اولیا
+            </div>
+
+            <a href="#announcements" class="admin-notification">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notification-dot"></span>
+            </a>
+
+            <div class="avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <div class="app-shell">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="profile">
+
+                <div class="profile-avatar">
+                    <i class="fa-solid fa-user-group"></i>
+                </div>
+
+                <div>
+                    <h3>مریم محمدی</h3>
+                    <p>مادر آرش احمدی</p>
+                </div>
+
+            </div>
+
+
+            <nav class="nav">
+
+                <span class="nav-caption">منوی والدین</span>
+
+                <a class="active" href="#overview">
+                    <i class="fa-solid fa-house"></i>
+                    <span>نمای کلی</span>
+                </a>
+
+                <a href="#student">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <span>اطلاعات فرزندم</span>
+                </a>
+
+                <a href="#grades">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span>نمرات و کارنامه</span>
+                </a>
+
+                <a href="#attendance">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>حضور و غیاب</span>
+                </a>
+
+                <a href="#schedule">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <span>برنامه هفتگی</span>
+                </a>
+
+                <a href="#homework">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <span>وضعیت تکالیف</span>
+                    <span class="nav-badge">۲</span>
+                </a>
+
+                <a href="#announcements">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <span>اطلاعیه‌های مدرسه</span>
+                </a>
+
+                <a href="#messages">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>پیام‌ها</span>
+                </a>
+
+                <a href="#communication">
+                    <i class="fa-solid fa-comments"></i>
+                    <span>ارتباط با مدرسه</span>
+                </a>
+
+                <a href="#student">
+                    <i class="fa-regular fa-id-card"></i>
+                    <span>پروفایل فرزندم</span>
+                </a>
+
+                <span class="nav-caption">حساب کاربری</span>
+
+                <a href="parent-login.html">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>خروج از حساب</span>
+                </a>
+
+            </nav>
+
+
+            <div class="sidebar-note">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                <div>
+                    <strong>یادآوری امروز</strong>
+                    <p>همراهی شما، قدمی مؤثر در مسیر موفقیت فرزندتان است.</p>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main">
+
+
+            <!-- Heading -->
+            <section class="page-heading" id="overview">
+
+                <div>
+                    <span class="eyebrow">داشبورد والدین</span>
+
+                    <h1>سلام، مریم عزیز!</h1>
+
+                    <p class="muted">
+                        به پنل اولیای دانش‌نوین خوش آمدید.
+                        از اینجا می‌توانید وضعیت تحصیلی و فعالیت‌های فرزندتان را دنبال کنید.
+                    </p>
+                </div>
+
+                <div class="admin-heading-actions">
+
+                    <span class="today">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        گزارش تحصیلی فرزندم
+                    </span>
+
+                </div>
+
+            </section>
+
+
+            <!-- Student Selector -->
+            <section class="panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>دانش‌آموز موردنظر</h2>
+                        <p class="muted">اطلاعات فرزند تحت سرپرستی شما</p>
+                    </div>
+
+                    <i class="fa-solid fa-users"></i>
+
+                </div>
+
+                <div class="list-row">
+
+                    <div>
+                        <strong>آرش احمدی</strong>
+                        <p class="muted">پایه نهم | کلاس ۹۰۲</p>
+                    </div>
+
+                    <span class="status">فعال</span>
+
+                </div>
+
+            </section>
+
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+
+                    <div>
+                        <p>میانگین نمرات</p>
+                        <h2>۱۸.۴۵</h2>
+                        <span class="muted">از ۲۰</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+
+                    <div>
+                        <p>درصد حضور</p>
+                        <h2>۹۶٪</h2>
+                        <span class="muted">حضور در کلاس‌ها</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-user-xmark"></i>
+                    </div>
+
+                    <div>
+                        <p>تعداد غیبت</p>
+                        <h2>۲</h2>
+                        <span class="muted">در این ماه</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+
+                    <div>
+                        <p>رتبه کلاسی</p>
+                        <h2>۳</h2>
+                        <span class="muted">از ۳۰ دانش‌آموز</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Academic Progress -->
+            <section class="admin-section">
+
+                <div class="section-title">
+
+                    <div>
+                        <h2>وضعیت تحصیلی فرزندم</h2>
+                        <p class="muted">نگاهی به عملکرد و روند پیشرفت درسی</p>
+                    </div>
+
+                </div>
+
+
+                <div class="pulse-grid">
+
+                    <div class="pulse-card">
+
+                        <div class="panel-heading">
+                            <span>پیشرفت تحصیلی</span>
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <h2>۸۸٪</h2>
+
+                        <div class="pulse-track">
+                            <span style="width: 88%"></span>
+                        </div>
+
+                        <p class="muted">عملکرد کلی در درس‌های این ترم</p>
+
+                    </div>
+
+
+                    <div class="pulse-card">
+
+                        <div class="panel-heading">
+                            <span>انجام تکالیف</span>
+                            <i class="fa-solid fa-clipboard-check"></i>
+                        </div>
+
+                        <h2>۸۰٪</h2>
+
+                        <div class="pulse-track">
+                            <span style="width: 80%"></span>
+                        </div>
+
+                        <p class="muted">میزان تکالیف تکمیل‌شده</p>
+
+                    </div>
+
+
+                    <div class="pulse-card">
+
+                        <div class="panel-heading">
+                            <span>حضور در کلاس</span>
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+
+                        <h2>۹۶٪</h2>
+
+                        <div class="pulse-track">
+                            <span style="width: 96%"></span>
+                        </div>
+
+                        <p class="muted">میزان حضور در جلسات آموزشی</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Main Grid -->
+            <div class="content-grid">
+
+
+                <!-- Homework -->
+                <section class="panel" id="homework">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>آخرین تکالیف</h2>
+                            <p class="muted">وضعیت تکالیف و مهلت تحویل</p>
+                        </div>
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>تحقیق درباره منابع آب</strong>
+                            <p class="muted">درس علوم</p>
+                        </div>
+
+                        <span class="status">تحویل شده</span>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>حل تمرین فصل چهارم</strong>
+                            <p class="muted">درس ریاضی</p>
+                        </div>
+
+                        <span class="nav-badge">باقی‌مانده</span>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>پروژه درس علوم</strong>
+                            <p class="muted">در انتظار بررسی معلم</p>
+                        </div>
+
+                        <span class="nav-badge">در انتظار</span>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Weekly Schedule -->
+                <section class="panel" id="schedule">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>برنامه کلاس‌های امروز</h2>
+                            <p class="muted">برنامه آموزشی فرزندتان</p>
+                        </div>
+
+                        <i class="fa-regular fa-calendar-days"></i>
+
+                    </div>
+
+
+                    <div class="calendar-event">
+
+                        <div>
+                            <strong>ریاضی</strong>
+                            <p class="muted">کلاس ۹۰۲ | آقای احمدی</p>
+                        </div>
+
+                        <span>۸:۰۰ - ۹:۳۰</span>
+
+                    </div>
+
+
+                    <div class="calendar-event">
+
+                        <div>
+                            <strong>علوم</strong>
+                            <p class="muted">کلاس ۹۰۲ | خانم رضایی</p>
+                        </div>
+
+                        <span>۱۰:۰۰ - ۱۱:۳۰</span>
+
+                    </div>
+
+
+                    <div class="calendar-event">
+
+                        <div>
+                            <strong>زبان انگلیسی</strong>
+                            <p class="muted">کلاس ۹۰۲ | آقای محمدی</p>
+                        </div>
+
+                        <span>۱۲:۰۰ - ۱۳:۰۰</span>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Grades -->
+                <section class="panel" id="grades">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>آخرین نمرات</h2>
+                            <p class="muted">نتایج ارزیابی‌های اخیر</p>
+                        </div>
+
+                        <i class="fa-solid fa-chart-column"></i>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>ریاضی</strong>
+                            <p class="muted">آزمون کلاسی</p>
+                        </div>
+
+                        <strong class="metric">۱۹</strong>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>علوم</strong>
+                            <p class="muted">آزمون فصل دوم</p>
+                        </div>
+
+                        <strong class="metric">۱۸.۵</strong>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>زبان انگلیسی</strong>
+                            <p class="muted">آزمون کتبی</p>
+                        </div>
+
+                        <strong class="metric">۲۰</strong>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>فارسی</strong>
+                            <p class="muted">ارزیابی ماهانه</p>
+                        </div>
+
+                        <strong class="metric">۱۷.۵</strong>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Attendance -->
+                <section class="panel" id="attendance">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>وضعیت حضور و غیاب</h2>
+                            <p class="muted">گزارش حضور فرزندتان در کلاس‌ها</p>
+                        </div>
+
+                        <i class="fa-solid fa-user-check"></i>
+
+                    </div>
+
+
+                    <div class="attendance-summary">
+
+                        <div class="attendance-circle">
+                            <strong>۹۶٪</strong>
+                            <span>حضور</span>
+                        </div>
+
+                        <div class="legend">
+
+                            <p>
+                                <span></span>
+                                روزهای حضور: ۲۴
+                            </p>
+
+                            <p>
+                                <span></span>
+                                روزهای غیبت: ۲
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Announcements -->
+                <section class="panel" id="announcements">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>اطلاعیه‌های مدرسه</h2>
+                            <p class="muted">آخرین اخبار و اطلاع‌رسانی‌ها</p>
+                        </div>
+
+                        <i class="fa-solid fa-bullhorn"></i>
+
+                    </div>
+
+
+                    <div class="alert-item">
+
+                        <div>
+                            <strong>جلسه اولیا و مربیان</strong>
+                            <p class="muted">
+                                جلسه اولیا و مربیان روز چهارشنبه برگزار خواهد شد.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="alert-item">
+
+                        <div>
+                            <strong>شروع امتحانات میان‌ترم</strong>
+                            <p class="muted">
+                                برنامه امتحانات در سامانه قرار گرفت.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="alert-item">
+
+                        <div>
+                            <strong>مسابقات علمی مدرسه</strong>
+                            <p class="muted">
+                                ثبت‌نام مسابقات علمی آغاز شده است.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Messages -->
+                <section class="panel" id="messages">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>پیام‌های اخیر</h2>
+                            <p class="muted">پیام‌های مدرسه و معلمان</p>
+                        </div>
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>پیام از دبیر ریاضی</strong>
+                            <p class="muted">درباره عملکرد درسی فرزندتان</p>
+                        </div>
+
+                        <span class="nav-badge">جدید</span>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>پیام از مدیریت مدرسه</strong>
+                            <p class="muted">اطلاع‌رسانی جلسه اولیا</p>
+                        </div>
+
+                        <span class="muted">دیروز</span>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>پیام از مشاور مدرسه</strong>
+                            <p class="muted">پیگیری وضعیت آموزشی</p>
+                        </div>
+
+                        <span class="muted">۲ روز پیش</span>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Communication -->
+                <section class="panel" id="communication">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>ارتباط با مدرسه</h2>
+                            <p class="muted">راه‌های ارتباطی با کادر آموزشی</p>
+                        </div>
+
+                        <i class="fa-solid fa-comments"></i>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>مدیریت مدرسه</strong>
+                            <p class="muted">پیگیری امور آموزشی و اداری</p>
+                        </div>
+
+                        <i class="fa-solid fa-school"></i>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>مشاور تحصیلی</strong>
+                            <p class="muted">پیگیری وضعیت تحصیلی و آموزشی</p>
+                        </div>
+
+                        <i class="fa-solid fa-user-tie"></i>
+
+                    </div>
+
+
+                    <div class="list-row">
+
+                        <div>
+                            <strong>معلمان</strong>
+                            <p class="muted">ارتباط با دبیران فرزندتان</p>
+                        </div>
+
+                        <i class="fa-solid fa-chalkboard-user"></i>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Student Profile -->
+                <section class="panel" id="student">
+
+                    <div class="panel-heading">
+
+                        <div>
+                            <h2>اطلاعات فرزندم</h2>
+                            <p class="muted">مشخصات دانش‌آموز</p>
+                        </div>
+
+                        <i class="fa-regular fa-id-card"></i>
+
+                    </div>
+
+
+                    <div class="list-row">
+                        <strong>نام و نام خانوادگی</strong>
+                        <span class="muted">آرش احمدی</span>
+                    </div>
+
+
+                    <div class="list-row">
+                        <strong>پایه تحصیلی</strong>
+                        <span class="muted">نهم</span>
+                    </div>
+
+
+                    <div class="list-row">
+                        <strong>کلاس</strong>
+                        <span class="muted">۹۰۲</span>
+                    </div>
+
+
+                    <div class="list-row">
+                        <strong>نام مدرسه</strong>
+                        <span class="muted">دانش‌نوین</span>
+                    </div>
+
+
+                    <div class="list-row">
+                        <strong>کد دانش‌آموزی</strong>
+                        <span class="muted">۱۴۰۵۱۰۰۱</span>
+                    </div>
+
+                </section>
+
+
+            </div>
+
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>© تمامی حقوق برای سامانه آموزشی دانش‌نوین محفوظ است.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
 <html lang="fa" dir="rtl" class="scroll-smooth">
 
 <head>
@@ -979,3 +1770,4 @@
 </body>
 
 </html>
+
