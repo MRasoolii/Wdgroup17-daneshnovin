@@ -1,0 +1,370 @@
+/* =========================================
+   STUDENT DASHBOARD
+   Shared layout: Teacher Dashboard
+========================================= */
+
+/* Student Profile */
+
+.student-dashboard .profile h3 {
+    color: #fff;
+    font-size: .95rem;
+    margin: 0;
+}
+
+.student-dashboard .profile p {
+    color: rgba(224, 247, 250, .7);
+    font-size: .7rem;
+    margin: 0;
+}
+
+
+/* Page Heading */
+
+.student-dashboard .admin-heading-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Statistics */
+
+.student-dashboard .stat-card p {
+    color: #78999c;
+    font-size: .72rem;
+    margin: 0;
+}
+
+.student-dashboard .stat-card h2 {
+    color: #006064;
+    font-size: 1.45rem;
+    margin: .25rem 0;
+}
+
+.student-dashboard .stat-card .muted {
+    font-size: .65rem;
+}
+
+
+/* Learning Progress */
+
+.student-dashboard .admin-section {
+    margin: 30px 0;
+}
+
+.student-dashboard .section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 17px;
+}
+
+.student-dashboard .section-title h2 {
+    color: #006064;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 4px 0;
+}
+
+.student-dashboard .section-title p {
+    color: #91a9ab;
+    font-size: .68rem;
+    margin: 0;
+}
+
+.student-dashboard .pulse-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.student-dashboard .pulse-card {
+    background: #fff;
+    border: 1px solid #e8f0ef;
+    border-radius: 18px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.student-dashboard .pulse-card .panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 17px;
+}
+
+.student-dashboard .pulse-card .panel-heading span {
+    color: #849a99;
+    font-size: 11px;
+}
+
+.student-dashboard .pulse-card .panel-heading i {
+    color: #159b9a;
+    font-size: 17px;
+}
+
+.student-dashboard .pulse-card h2 {
+    color: #006064;
+    font-size: 27px;
+    margin: 0 0 15px;
+}
+
+.student-dashboard .pulse-track {
+    height: 7px;
+    border-radius: 20px;
+    background: #edf3f2;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.student-dashboard .pulse-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #32b9ae, #168c88);
+}
+
+.student-dashboard .pulse-card > p {
+    color: #829594;
+    font-size: 11px;
+    margin: 0;
+}
+
+
+/* Content Panels */
+
+.student-dashboard .content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.student-dashboard .panel {
+    background: #fff;
+    border: 1px solid #e8f0ef;
+    border-radius: 18px;
+    padding: 20px;
+    min-width: 0;
+    box-shadow: 0 5px 18px rgba(0, 96, 100, .045);
+}
+
+.student-dashboard .panel-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #edf2f1;
+}
+
+.student-dashboard .panel-heading h2 {
+    color: #006064;
+    font-size: .95rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.student-dashboard .panel-heading p {
+    color: #91a9ab;
+    font-size: .68rem;
+    margin: 5px 0 0;
+}
+
+.student-dashboard .panel-heading > i {
+    color: #159b9a;
+    font-size: 18px;
+}
+
+
+/* List Rows */
+
+.student-dashboard .list-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #edf2f1;
+}
+
+.student-dashboard .list-row:last-child {
+    border-bottom: none;
+}
+
+.student-dashboard .list-row strong {
+    color: #315e61;
+    font-size: .78rem;
+}
+
+.student-dashboard .list-row p {
+    color: #91a9ab;
+    font-size: .66rem;
+    margin: 5px 0 0;
+}
+
+.student-dashboard .list-row .metric {
+    color: #168e88;
+    font-size: 1rem;
+}
+
+
+/* Badges */
+
+.student-dashboard .nav-badge {
+    white-space: nowrap;
+    background: #eaf5f3;
+    color: #16877e;
+    border-radius: 20px;
+    padding: 4px 9px;
+    font-size: 10px;
+}
+
+
+/* Calendar */
+
+.student-dashboard .calendar-event {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #edf2f1;
+}
+
+.student-dashboard .calendar-event:last-child {
+    border-bottom: none;
+}
+
+.student-dashboard .calendar-event strong {
+    display: block;
+    color: #315e61;
+    font-size: .78rem;
+}
+
+.student-dashboard .calendar-event p {
+    color: #91a9ab;
+    font-size: .66rem;
+    margin: 5px 0 0;
+}
+
+.student-dashboard .calendar-event > span {
+    white-space: nowrap;
+    background: #eaf7f5;
+    color: #168e88;
+    padding: 6px 9px;
+    border-radius: 9px;
+    font-size: 10px;
+}
+
+
+/* Announcements */
+
+.student-dashboard .alert-item {
+    padding: 13px 0;
+    border-bottom: 1px solid #edf2f1;
+}
+
+.student-dashboard .alert-item:last-child {
+    border-bottom: none;
+}
+
+.student-dashboard .alert-item strong {
+    color: #315e61;
+    font-size: .78rem;
+}
+
+.student-dashboard .alert-item p {
+    color: #91a9ab;
+    font-size: .66rem;
+    margin: 5px 0 0;
+}
+
+
+/* Attendance */
+
+.student-dashboard .attendance-summary {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 0;
+}
+
+.student-dashboard .attendance-circle {
+    width: 145px;
+    height: 145px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: conic-gradient(
+        #21a99b 0% 96%,
+        #edf1f0 96% 100%
+    );
+    position: relative;
+}
+
+.student-dashboard .attendance-circle::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    background: white;
+    border-radius: 50%;
+}
+
+.student-dashboard .attendance-circle strong {
+    position: relative;
+    color: #006064;
+    font-size: 25px;
+}
+
+.student-dashboard .attendance-circle span {
+    position: relative;
+    color: #91a9ab;
+    font-size: 11px;
+}
+
+.student-dashboard .legend p {
+    color: #829594;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.student-dashboard .legend p span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #21a99b;
+}
+
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+    .student-dashboard .pulse-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .student-dashboard .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-dashboard .pulse-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .student-dashboard .pulse-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-dashboard .attendance-summary {
+        gap: 15px;
+    }
+}
