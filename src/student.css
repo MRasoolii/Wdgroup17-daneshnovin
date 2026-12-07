@@ -801,3 +801,28 @@ body.student-dashboard > .topbar {
         height: 66px;
     }
 }
+
+/* یکسان‌سازی اندازه نوشته سربرگ با پنل معلم و نمایش منوی همبرگری */
+.student-dashboard .topbar .brand strong {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.student-dashboard .topbar .brand small {
+    font-size: .68rem;
+}
+
+@media (max-width: 760px) {
+    .student-dashboard .topbar > .sidebar-toggle {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        color: #006064;
+        font-size: 1.4rem;
+        visibility: visible;
+        opacity: 1;
+    }
+}
