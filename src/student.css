@@ -953,3 +953,61 @@ body.student-dashboard .topbar .brand small {
         color: #006064 !important;
     }
 }
+
+
+/* چیدمان نهایی هدر موبایل دانش‌آموز: منو در سمت راست و جدا از لوگو */
+@media screen and (max-width: 760px) {
+    body.student-dashboard .topbar {
+        position: fixed !important;
+        top: 0 !important;
+        right: 0 !important;
+        left: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        min-height: 66px !important;
+        padding: 0 12px !important;
+        box-sizing: border-box !important;
+    }
+
+    body.student-dashboard .topbar > button#sidebar-toggle {
+        display: inline-flex !important;
+        position: absolute !important;
+        right: 12px !important;
+        left: auto !important;
+        top: 50% !important;
+        transform: translateY(-50%) !important;
+        width: 40px !important;
+        min-width: 40px !important;
+        height: 40px !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        color: #006064 !important;
+        background: #b2ebf2 !important;
+        border: 0 !important;
+        border-radius: 12px !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        z-index: 120 !important;
+    }
+
+    body.student-dashboard .topbar > button#sidebar-toggle i {
+        display: block !important;
+        font-size: 21px !important;
+        color: #006064 !important;
+    }
+
+    body.student-dashboard .topbar > .brand {
+        margin: 0 52px 0 0 !important;
+        min-width: 0 !important;
+        flex: 1 1 auto !important;
+        gap: 8px !important;
+    }
+
+    body.student-dashboard .topbar > .top-actions {
+        flex: 0 0 auto !important;
+        gap: 10px !important;
+    }
+}
