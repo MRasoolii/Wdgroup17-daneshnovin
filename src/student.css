@@ -738,3 +738,23 @@
 
 /* کنترل منوی کشویی دانش‌آموز از قوانین مشترک پنل مدیر
    در src/output.css استفاده می‌کند تا رفتار دو پنل یکسان باشد. */
+
+/* قرارگیری دکمه منوی دانش‌آموز در لبه راست سربرگ، مانند پنل مدیریت */
+@media (max-width: 760px) {
+    .student-dashboard .topbar {
+        position: sticky;
+        position: relative;
+    }
+
+    .student-dashboard .sidebar-toggle {
+        position: absolute;
+        right: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 2;
+    }
+
+    .student-dashboard .topbar > .brand {
+        margin-right: 2.5rem;
+    }
+}
