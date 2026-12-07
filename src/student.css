@@ -741,7 +741,9 @@
 
 /* جای‌گذاری منوی همبرگری در سمت راست سربرگ در همه اندازه‌های صفحه */
 .student-dashboard .topbar {
-    position: relative;
+    position: sticky;
+    top: 0;
+    z-index: 30;
 }
 
 .student-dashboard .topbar > .sidebar-toggle {
