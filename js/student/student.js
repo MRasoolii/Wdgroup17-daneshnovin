@@ -5,6 +5,7 @@
 import { getElement } from "../core/dom.js";
 import { handleLogin } from "../auth/login.js";
 import { protectRoute, setupLogout } from "../auth/session.js";
+import { setupSidebar } from "../core/sidebar.js";
 
 
 // راه‌اندازی فرم ورود دانش‌آموز
@@ -26,6 +27,7 @@ const initStudentPanel = () => {
     console.log("Student Panel Initialized");
     // مدیریت خروج از حساب
     setupLogout();
+    setupSidebar();
 };
 // تشخیص صفحه و اجرای ماژول مربوطه
 document.addEventListener("DOMContentLoaded", () => {

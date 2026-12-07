@@ -23,22 +23,28 @@
 
 <body class="teacher-dashboard admin-dashboard student-dashboard">
 
-    <!-- Topbar -->
+    <!-- Topbar: منوی همبرگری در ابتدای سربرگ، مانند پنل مدیریت -->
     <header class="topbar">
+        <button
+            class="sidebar-toggle"
+            id="sidebar-toggle"
+            type="button"
+            aria-controls="dashboard-sidebar"
+            aria-expanded="false"
+            aria-label="باز کردن منو"
+        >
+            <i class="fa-solid fa-bars"></i>
+        </button>
 
-        <div class="brand">
-            <div class="brand-mark">
-                <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-
-            <div>
-                <h2>دانش‌نوین</h2>
-                <span>سامانه هوشمند آموزشی</span>
-            </div>
-        </div>
+        <a class="brand" href="../index.html">
+            <span class="brand-mark"><i class="fa-solid fa-graduation-cap"></i></span>
+            <span>
+                <strong>دانش‌نوین</strong>
+                <small>سامانه آموزشی مدرسه</small>
+            </span>
+        </a>
 
         <div class="top-actions">
-
             <div class="today">
                 <i class="fa-regular fa-calendar"></i>
                 پنل اولیا
@@ -61,7 +67,8 @@
     <div class="app-shell">
 
         <!-- Sidebar -->
-        <aside class="sidebar">
+        <aside class="sidebar" id="dashboard-sidebar">
+            <button class="sidebar-close" id="sidebar-close" type="button" aria-label="بستن منو"><i class="fa-solid fa-xmark"></i></button>
 
             <div class="profile">
 

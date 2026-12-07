@@ -5,6 +5,7 @@
 import { getElement } from "../core/dom.js";
 import { handleLogin } from "../auth/login.js";
 import { protectRoute, setupLogout } from "../auth/session.js";
+import { setupSidebar } from "../core/sidebar.js";
 
 // راه‌اندازی فرم ورود اولیا
 const initParentLogin = () => {
@@ -24,6 +25,7 @@ const initParentPanel = () => {
     console.log("Parent Panel Initialized");
     // مدیریت خروج از حساب
     setupLogout();
+    setupSidebar();
 };
 
 // تشخیص صفحه و اجرای ماژول مربوطه
