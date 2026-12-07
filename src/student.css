@@ -925,3 +925,31 @@ body.student-dashboard .topbar .brand small {
         font-size: 11px !important;
     }
 }
+
+
+/* نمایش قطعی آیکون منوی همبرگری در نسخه موبایل پنل دانش‌آموز */
+@media screen and (max-width: 760px) {
+    body.student-dashboard .topbar > #sidebar-toggle {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        flex: 0 0 40px !important;
+        width: 40px !important;
+        min-width: 40px !important;
+        height: 40px !important;
+        position: relative !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        color: #006064 !important;
+        z-index: 100 !important;
+    }
+
+    body.student-dashboard .topbar > #sidebar-toggle i {
+        display: inline-block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        font-size: 22px !important;
+        line-height: 1 !important;
+        color: #006064 !important;
+    }
+}
