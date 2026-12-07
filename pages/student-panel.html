@@ -22,28 +22,36 @@
 
 <body class="teacher-dashboard admin-dashboard student-dashboard">
 
-    <!-- Topbar -->
+    <!-- Topbar: ترتیب اجزا مطابق سربرگ پنل مدیریت -->
     <header class="topbar">
+        <button
+            type="button"
+            class="sidebar-toggle"
+            id="sidebar-toggle"
+            aria-label="باز کردن منو"
+            aria-controls="dashboard-sidebar"
+            aria-expanded="false"
+        >
+            <i class="fa-solid fa-bars"></i>
+        </button>
 
-        <div class="brand">
-            <div class="brand-mark">
+        <a class="brand" href="../index.html">
+            <span class="brand-mark">
                 <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-
-            <div>
-                <h2>دانش‌نوین</h2>
-                <span>سامانه هوشمند آموزشی</span>
-            </div>
-        </div>
+            </span>
+            <span>
+                <strong>دانش‌نوین</strong>
+                <small>سامانه هوشمند آموزشی</small>
+            </span>
+        </a>
 
         <div class="top-actions">
-            <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-controls="dashboard-sidebar" aria-expanded="false" aria-label="باز کردن منو"><i class="fa-solid fa-bars"></i></button>
-            <div class="today">
+            <span class="today">
                 <i class="fa-regular fa-calendar"></i>
                 پنل دانش‌آموز
-            </div>
+            </span>
 
-            <a href="#announcements" class="admin-notification">
+            <a href="#announcements" class="admin-notification" aria-label="اعلان‌ها">
                 <i class="fa-regular fa-bell"></i>
                 <span class="notification-dot"></span>
             </a>
@@ -52,7 +60,6 @@
                 <i class="fa-solid fa-user"></i>
             </div>
         </div>
-
     </header>
 
 
