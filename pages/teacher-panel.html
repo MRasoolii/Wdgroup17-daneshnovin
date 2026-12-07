@@ -9,15 +9,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../src/output.css">
+  <link rel="stylesheet" href="../src/student.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body class="teacher-dashboard">
   <header class="topbar">
     <a class="brand" href="../index.html"><span class="brand-mark">د</span><span><strong>دانش‌نوین</strong><small>سامانه آموزشی مدرسه</small></span></a>
-    <div class="top-actions"><span class="today">پنل آموزشی</span><div class="avatar" aria-label="حساب کاربری معلم">ع</div></div>
+    <div class="top-actions"><button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-controls="dashboard-sidebar" aria-expanded="false" aria-label="باز کردن منو"><i class="fa-solid fa-bars"></i></button><span class="today">پنل آموزشی</span><div class="avatar" aria-label="حساب کاربری معلم">ع</div></div>
   </header>
   <div class="app-shell">
-    <aside class="sidebar">
+    <aside class="sidebar" id="dashboard-sidebar">
+            <button class="sidebar-close" id="sidebar-close" type="button" aria-label="بستن منو"><i class="fa-solid fa-xmark"></i></button>
       <div class="profile"><div class="profile-avatar">ع</div><strong>سرکار خانم فاطمه علیزاده <br>دبیر ریاضیات</strong><span>به پنل آموزشی خوش آمدید</span></div>
     
     
