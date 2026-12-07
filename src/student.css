@@ -880,3 +880,20 @@ body.student-dashboard .topbar > .brand {
         flex: 0 0 auto;
     }
 }
+
+
+/* یکسان‌سازی تایپوگرافی پنل دانش‌آموز در دسکتاپ و موبایل */
+body.student-dashboard {
+    font-family: 'Vazirmatn', sans-serif !important;
+}
+
+body.student-dashboard :is(h1, h2, h3, h4, p, a, span, strong, small, label, button, input, select, textarea, li, th, td) {
+    font-family: 'Vazirmatn', sans-serif !important;
+}
+
+/* جلوگیری از کوچک شدن ناخواسته اندازه نوشته‌ها در موبایل */
+@media (max-width: 480px) {
+    body.student-dashboard .stat-card strong {
+        font-size: 1.45rem !important;
+    }
+}
