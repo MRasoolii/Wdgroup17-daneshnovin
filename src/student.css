@@ -802,27 +802,47 @@ body.student-dashboard > .topbar {
     }
 }
 
-/* یکسان‌سازی اندازه نوشته سربرگ با پنل معلم و نمایش منوی همبرگری */
-.student-dashboard .topbar .brand strong {
-    font-size: 1rem;
+
+
+/* اصلاح قطعی سربرگ پنل دانش‌آموز؛ هم‌تراز با پنل معلم */
+body.student-dashboard .topbar .brand strong {
+    display: block;
+    font-size: 1rem !important;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+body.student-dashboard .topbar .brand small {
+    display: block;
+    margin-top: 3px;
+    font-size: .68rem !important;
     line-height: 1.5;
 }
 
-.student-dashboard .topbar .brand small {
-    font-size: .68rem;
-}
-
 @media (max-width: 760px) {
-    .student-dashboard .topbar > .sidebar-toggle {
+    body.student-dashboard .topbar > button#sidebar-toggle {
         display: inline-flex !important;
+        position: absolute;
+        right: 1rem;
+        left: auto;
+        top: 50%;
+        transform: translateY(-50%);
         align-items: center;
         justify-content: center;
         width: 40px;
         height: 40px;
         padding: 0;
+        border: 0;
+        background: transparent;
         color: #006064;
         font-size: 1.4rem;
-        visibility: visible;
-        opacity: 1;
+        visibility: visible !important;
+        opacity: 1 !important;
+        z-index: 60;
+        cursor: pointer;
+    }
+
+    body.student-dashboard .topbar > .brand {
+        margin-right: 3rem;
     }
 }
