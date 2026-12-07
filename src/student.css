@@ -897,3 +897,31 @@ body.student-dashboard :is(h1, h2, h3, h4, p, a, span, strong, small, label, but
         font-size: 1.45rem !important;
     }
 }
+
+
+/* تثبیت کامل فونت و اندازه عنوان سربرگ دانش‌آموز در تمام نمایشگرها */
+body.student-dashboard .topbar .brand strong {
+    font-family: 'Vazirmatn', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0 !important;
+}
+
+body.student-dashboard .topbar .brand small {
+    font-family: 'Vazirmatn', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0 !important;
+}
+
+@media (max-width: 700px) {
+    body.student-dashboard .topbar .brand strong {
+        font-size: 16px !important;
+    }
+
+    body.student-dashboard .topbar .brand small {
+        font-size: 11px !important;
+    }
+}
