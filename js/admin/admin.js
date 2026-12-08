@@ -109,6 +109,7 @@ const initAdminPanel = () => {
   setupStudentEdit();
   setupStudentDelete();
   setupStudentModals();
+  initReportExport();
 };
 
 // تشخیص صفحه و اجرای ماژول مربوطه
@@ -325,6 +326,18 @@ const setupStudentModals = () => {
         event.target.closest(".student-modal-cancel")
       ) {
         modal.hidden = true;
+        // خروجی گرفتن از گزارش پنل مدیریت
+const initReportExport = () => {
+  const exportButton = getElement("#export-report");
+
+  if (!exportButton) return;
+
+  exportButton.addEventListener("click", () => {
+    showToast("گزارش برای چاپ آماده شد.", "success");
+
+    window.print();
+  });
+};
       }
     });
   });
