@@ -172,13 +172,13 @@
             </p>
           </div>
 
-          <div class="admin-heading-actions">
-            <button class="button secondary-button" type="button">
+          <div class="admin-heading-actions" >
+            <button id="export-report" class="button secondary-button" type="button">
               <i class="fa-solid fa-download"></i>
               خروجی گزارش
             </button>
 
-            <button class="button" type="button">
+            <button id="add-announcement-modal" class="button" type="button">
               <i class="fa-solid fa-plus"></i>
               افزودن اطلاعیه
             </button>
@@ -1476,7 +1476,133 @@
         </div>
       </div>
     </div>
+    <!-- Add Homework Modal -->
+<div class="modal-overlay" id="add-homework-modal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div>
+        <span class="modal-eyebrow">HOMEWORK MANAGEMENT</span>
+        <h2>افزودن تکلیف جدید</h2>
+        <p>اطلاعات تکلیف و جزئیات مربوط به کلاس را وارد کنید.</p>
+      </div>
 
+      <a href="#overview" class="modal-close" aria-label="بستن">
+        <i class="fa-solid fa-xmark"></i>
+      </a>
+    </div>
+
+    <form class="modal-form" id="add-homework-form">
+
+      <div class="modal-section-title">
+        <i class="fa-solid fa-book-open"></i>
+        اطلاعات تکلیف
+      </div>
+
+      <div class="modal-form-grid">
+
+        <div class="modal-field">
+          <label for="homework-title">عنوان تکلیف <span>*</span></label>
+          <input
+            type="text"
+            id="homework-title"
+            placeholder="مثلاً حل تمرین فصل سوم"
+            required
+          />
+        </div>
+
+        <div class="modal-field">
+          <label for="homework-subject">درس <span>*</span></label>
+          <select id="homework-subject" required>
+            <option value="">انتخاب درس</option>
+            <option>ریاضی</option>
+            <option>علوم تجربی</option>
+            <option>فیزیک</option>
+            <option>شیمی</option>
+            <option>زیست‌شناسی</option>
+            <option>ادبیات فارسی</option>
+            <option>زبان انگلیسی</option>
+            <option>عربی</option>
+            <option>مطالعات اجتماعی</option>
+            <option>دین و زندگی</option>
+            <option>کامپیوتر</option>
+            <option>سایر</option>
+          </select>
+        </div>
+
+        <div class="modal-field">
+          <label for="homework-grade">پایه تحصیلی <span>*</span></label>
+          <select id="homework-grade" required>
+            <option value="">انتخاب پایه</option>
+            <option>هفتم</option>
+            <option>هشتم</option>
+            <option>نهم</option>
+            <option>دهم</option>
+            <option>یازدهم</option>
+            <option>دوازدهم</option>
+          </select>
+        </div>
+
+        <div class="modal-field">
+          <label for="homework-class">کلاس <span>*</span></label>
+          <select id="homework-class" required>
+            <option value="">انتخاب کلاس</option>
+            <option>الف</option>
+            <option>ب</option>
+            <option>ج</option>
+          </select>
+        </div>
+
+        <div class="modal-field">
+          <label for="homework-teacher">نام معلم</label>
+          <input
+            type="text"
+            id="homework-teacher"
+            placeholder="نام معلم مربوطه"
+          />
+        </div>
+
+        <div class="modal-field">
+          <label for="homework-deadline">مهلت تحویل <span>*</span></label>
+          <input type="date" id="homework-deadline" required />
+        </div>
+
+      </div>
+
+      <div class="modal-section-title">
+        <i class="fa-solid fa-align-right"></i>
+        توضیحات تکلیف
+      </div>
+
+      <div class="modal-field">
+        <label for="homework-description">شرح تکلیف <span>*</span></label>
+        <textarea
+          id="homework-description"
+          rows="5"
+          placeholder="توضیحات و دستورالعمل انجام تکلیف را بنویسید..."
+          required
+        ></textarea>
+      </div>
+
+      <div class="modal-field">
+        <label for="homework-attachment">پیوست فایل (اختیاری)</label>
+        <input type="file" id="homework-attachment" />
+      </div>
+
+      <div class="modal-actions">
+        <button type="reset" class="modal-cancel">
+          <i class="fa-solid fa-rotate-left"></i>
+          پاک کردن فرم
+        </button>
+
+        <button type="submit" class="modal-submit">
+          <i class="fa-solid fa-plus"></i>
+          ثبت تکلیف
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>
     <script type="module" src="../js/admin/admin.js"></script>
   </body>
 </html>
